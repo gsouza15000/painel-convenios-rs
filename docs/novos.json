@@ -1,6 +1,186 @@
 {
- "gerado_em": "2026-11-29T14:52-03:00",
+ "gerado_em": "2026-11-30T19:36-03:00",
  "novos": [
+  {
+   "k": "C 2026/2192",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE DILERMANDO DE AGUIAR",
+   "m": "DILERMANDO DE AGUIAR",
+   "vc": 64962.4,
+   "vi": "27/11/2026",
+   "vf": "26/11/2027",
+   "o": "Construção de cabanas em madeira para a Feira da Agricultura Familiar na Praça Baltazar Borges Marinho, em Dilermando RS",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "19/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4524",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE CAIBATE",
+   "m": "CAIBATE",
+   "vc": 0.0,
+   "vi": "27/11/2026",
+   "vf": "26/05/2027",
+   "o": "Constitui objeto do presente Termo de Cooperação Técnica a conjugação de esforços entre os partícipes a fim de possibilitar a colaboração mútua, visando à execução de serviços de recuperação de estradas vicinais, desassoreamento de rios e córregos, remoção de materiais e reconstruções de pontilhões e demais serviços originados de desastres climáticos, mediante disponibilização de horas máquinas, conforme ordem de serviço a ser emitida pela SEAPI, para atendimento aos municípios em situação de emergência ou calamidade pública, ocasionadas por desastres climáticos que interfiram na mobilidade e funcionamentos das comunidades rurais.",
+   "ar": [
+    "Ambiental",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "27/11/2026",
+   "tp": "",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4661",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "MUNICIPIO DE CARAA",
+   "m": "CARAA",
+   "vc": 199427.62,
+   "vi": "27/11/2026",
+   "vf": "28/05/2028",
+   "o": "Viabilizar ações de manutenção e melhorias em estradas vicinais na comunidade Sertão Rio dos Sinos, município de Caraa.",
+   "ar": [
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "25/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4742",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "MUNICIPIO DE PINHAL",
+   "m": "PINHAL",
+   "vc": 0.0,
+   "vi": "27/11/2026",
+   "vf": "26/05/2027",
+   "o": "Constitui objeto do presente Termo de Cooperação Técnica a conjugação de esforços entre os partícipes a fim de possibilitar a colaboração mútua, visando à execução de serviços de recuperação de estradas vicinais, desassoreamento de rios e córregos, remoção de materiais e reconstruções de pontilhões e demais serviços originados de desastres climáticos, mediante disponibilização de horas máquinas, conforme ordem de serviço a ser emitida pela SEAPI, para atendimento aos municípios em situação de emergência ou calamidade pública, ocasionadas por desastres climáticos que interfiram na mobilidade e funcionamentos das comunidades rurais.",
+   "ar": [
+    "Ambiental",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "27/11/2026",
+   "tp": "",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4743",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE ROQUE GONZALES",
+   "m": "ROQUE GONZALES",
+   "vc": 0.0,
+   "vi": "27/11/2026",
+   "vf": "26/05/2027",
+   "o": "Constitui objeto do presente Termo de Cooperação Técnica a conjugação de esforços entre os partícipes a fim de possibilitar a colaboração mútua, visando à execução de serviços de recuperação de estradas vicinais, desassoreamento de rios e córregos, remoção de materiais e reconstruções de pontilhões e demais serviços originados de desastres climáticos, mediante disponibilização de horas máquinas, conforme ordem de serviço a ser emitida pela SEAPI, para atendimento aos municípios em situação de emergência ou calamidade pública, ocasionadas por desastres climáticos que interfiram na mobilidade e funcionamentos das comunidades rurais.",
+   "ar": [
+    "Ambiental",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "27/11/2026",
+   "tp": "",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4463",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "HOSPITAL DE CARIDADE DE SANTIAGO",
+   "m": "SANTIAGO",
+   "vc": 4043347.26,
+   "vi": "26/11/2026",
+   "vf": "26/11/2027",
+   "o": "reconstrução de estrutura física hospitalar atingida por vendaval / granizo.",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "C 2026/4740",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "MUNICIPIO DE URUGUAIANA",
+   "m": "URUGUAIANA",
+   "vc": 0.0,
+   "vi": "27/11/2026",
+   "vf": "26/05/2027",
+   "o": "Constitui objeto do presente Termo de Cooperação Técnica a conjugação de esforços entre os partícipes a fim de possibilitar a colaboração mútua, visando à execução de serviços de recuperação de estradas vicinais, desassoreamento de rios e córregos, remoção de materiais e reconstruções de pontilhões e demais serviços originados de desastres climáticos, mediante disponibilização de horas máquinas, conforme ordem de serviço a ser emitida pela SEAPI, para atendimento aos municípios em situação de emergência ou calamidade pública, ocasionadas por desastres climáticos que interfiram na mobilidade e funcionamentos das comunidades rurais.",
+   "ar": [
+    "Ambiental",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "27/11/2026",
+   "tp": "",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "P 2026/3797",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPC DE IVOTI",
+   "m": "IVOTI",
+   "vc": 118151.06,
+   "vi": "13/11/2026",
+   "vf": "26/12/2028",
+   "o": "Executar o Serviço de Proteção Social Especial para Pessoas com Deficiência, Idosos e suas Famílias, em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "11/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-11-30"
+  },
+  {
+   "k": "P 2026/4168",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "LAR ISABEL OLIVEIRA RODRIGUES",
+   "m": "SANTO ANGELO",
+   "vc": 50000.0,
+   "vi": "25/11/2026",
+   "vf": "27/11/2027",
+   "o": "Qualificar o atendimento às pessoas idosas por meio da segurança alimentar.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Assistência social"
+   ],
+   "as": "23/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-11-30"
+  },
   {
    "k": "C 2025/3836",
    "t": "Convênio",
