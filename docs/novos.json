@@ -1,6 +1,193 @@
 {
- "gerado_em": "2026-11-30T19:36-03:00",
+ "gerado_em": "2026-12-02T03:55-03:00",
  "novos": [
+  {
+   "k": "C 2026/1633",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE SAO JOSE DO NORTE",
+   "m": "SAO JOSE DO NORTE",
+   "vc": 124303.24,
+   "vi": "30/11/2026",
+   "vf": "30/11/2027",
+   "o": "Fortalecimento da rede de promoção, proteção e defesa da pessoa idosa por meio de equipagem”",
+   "ar": [
+    "Pessoa idosa e com deficiência"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/4164",
+   "t": "Convênio",
+   "cc": "ESTADO DO RGS SECRETARIA DA SEGURANCA PUBLICA",
+   "cv": "PREF MUN DE ACEGUA",
+   "m": "ACEGUA",
+   "vc": 0.0,
+   "vi": "19/11/2026",
+   "vf": "19/11/2036",
+   "o": "O presente Termo de Cooperação tem por objeto a conjugação de esforços entre os partícipes para viabilizar e apoiar o processo de segurança pública no Município de Aceguá, por meio de sistema de videomonitoramento/cercamento eletrônico, de acordo com o Plano de Trabalho que é parte integrante do presente instrumento.",
+   "ar": [
+    "Segurança pública",
+    "Economia, trabalho e empresas"
+   ],
+   "as": "19/11/2026",
+   "tp": "",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/2336",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE CIDREIRA",
+   "m": "CIDREIRA",
+   "vc": 200040.0,
+   "vi": "26/11/2026",
+   "vf": "25/01/2028",
+   "o": "O objeto consiste na construção de Pavilhão para comercialização de produtos artesanais e da agricultura familiar.",
+   "ar": [
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "23/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/2357",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE COLINAS",
+   "m": "COLINAS",
+   "vc": 1000000.0,
+   "vi": "30/11/2026",
+   "vf": "30/11/2027",
+   "o": "Construção de viaduto com extensão de 32 metros e largura de 8 metros, destinado à transposição da ferrovia, visando à melhoria da mobilidade urbana e à segurança viária",
+   "ar": [
+    "Transportes e rodovias",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/2694",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE CRISSIUMAL",
+   "m": "CRISSIUMAL",
+   "vc": 50000.0,
+   "vi": "27/11/2026",
+   "vf": "30/11/2027",
+   "o": "Qualificação do espaço de convivência e fortalecimento de vínculos para idosos do CRAS.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/4310",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE COMUNICACAO",
+   "cv": "ASSOC RIOGRANDENSE EMPR ASS TEC EXT RURAL",
+   "m": "PORTO ALEGRE",
+   "vc": 0.0,
+   "vi": "30/11/2026",
+   "vf": "30/11/2031",
+   "o": "Transmitir o Programa Rio Grande Rural, com duração de 1 hora, produzido e gravado pela Emater/RS, de preferência, semanalmente, na grade de programação da TVE.",
+   "ar": [
+    "Agropecuária e rural"
+   ],
+   "as": "27/11/2026",
+   "tp": "",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/2937",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE SEVERIANO DE ALMEIDA",
+   "m": "SEVERIANO DE ALMEIDA",
+   "vc": 1000000.0,
+   "vi": "30/11/2026",
+   "vf": "30/11/2027",
+   "o": "Construção de pontes no município de Severiano de Almeida",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "C 2026/2662",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE VESPASIANO CORREA",
+   "m": "VESPASIANO CORREA",
+   "vc": 2434710.05,
+   "vi": "30/11/2026",
+   "vf": "30/11/2027",
+   "o": "Executar obra de infraestrutura pública para estabilização e contenção de talude na área central do Município de Vespasiano Corrêa/RS, junto à Avenida Professor Sérgio Beninho Gheno, visando atender às necessidades de recuperação, prevenção e mitigação de riscos decorrentes dos eventos climáticos extremos registrados nos anos de 2023 e 2024, por meio da realização de serviços de retaludamento, movimentação e remoção de solo, detonação e transporte de rochas, implantação de drenagem e demais intervenções necessárias à estabilização da área, conforme especificações técnicas, legislação vigente e Plano de Trabalho apresentado.",
+   "ar": [
+    "Ambiental",
+    "Educação",
+    "Transportes e rodovias",
+    "Economia, trabalho e empresas",
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "P 2026/3141",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "CTG SENTINELA DO JARAU",
+   "m": "QUARAI",
+   "vc": 50000.0,
+   "vi": "30/11/2026",
+   "vf": "30/05/2027",
+   "o": "A cultura gaúcha é rica em ritmos, texturas, aromas e oralidade. Contudo, para que essa herança seja verdadeiramente de todos, as atividades tradicionais precisam ser adaptadas sob a ótica da acessibilidade pedagógica e terapêutica. O projeto ”Tradição Inclusiva” surge como uma resposta à necessidade de criar espaços de pertencimento para crianças autistas e com necessidades especiais, utilizando o patrimônio imaterial do Rio Grande do Sul como ferramenta de desenvolvimento motor, cognitivo e social.",
+   "ar": [
+    "Infância e juventude",
+    "Pessoa idosa e com deficiência",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "27/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-02"
+  },
+  {
+   "k": "P 2026/3233",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "QUERO QUERO CENTRO DE TRADICOES GAUCHAS",
+   "m": "SAO JERONIMO",
+   "vc": 50000.0,
+   "vi": "30/11/2026",
+   "vf": "29/11/2027",
+   "o": "O projeto visa estruturar a entidade para os eventos comemorativos de final de ano e para a Temporada Verão no CTG 2027, garantindo as condições adequadas para a realização de oficinas culinárias, ensaios artísticos, bailes e atividades culturais ao ar livre. Para isto o projeto visa qualificar a infraestrutura material, operacional e de acervo do Centro de Tradições Gaúchas Quero-Quero por meio da aquisição de bens (equipamentos de gastronomia tradicionalista, mobiliário administrativo/conservação, utilitários para eventos e ferramentas de manutenção externa).",
+   "ar": [
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "27/11/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-02"
+  },
   {
    "k": "C 2026/2192",
    "t": "Convênio",
