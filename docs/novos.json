@@ -1,6 +1,1107 @@
 {
- "gerado_em": "2026-12-02T03:55-03:00",
+ "gerado_em": "2026-12-03T08:36-03:00",
  "novos": [
+  {
+   "k": "C 2026/1131",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE TORRES",
+   "m": "TORRES",
+   "vc": 100000.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Pavimentação das ruas Arthur M Sheffer e Dunas proporcionando melhora na mobilidade urbana e qualidade de vida.",
+   "ar": [
+    "Transportes e rodovias",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/1508",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE ARROIO DO TIGRE",
+   "m": "ARROIO DO TIGRE",
+   "vc": 100000.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Fortalecer a Rede de Atenção, Promoção e Defesa dos Direitos da Pessoa Idosa por meio de materiais e contratação.",
+   "ar": [
+    "Pessoa idosa e com deficiência"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/1832",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "ASSOC HOSPL SANTA RITA",
+   "m": "JABOTICABA",
+   "vc": 750000.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Construção de nova unidade funcional (Nutrição e Dietética)",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/3721",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE ARAMBARE",
+   "m": "ARAMBARE",
+   "vc": 79657.39,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Promover ações itinerantes de acolhimento, orientação e convivência a idosos de Arambaré, nas zonas urbana e rural.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Agropecuária e rural",
+    "Habitação e urbanismo",
+    "Assistência social"
+   ],
+   "as": "27/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2840",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE AUGUSTO PESTANA",
+   "m": "AUGUSTO PESTANA",
+   "vc": 100000.0,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Aquisição de veículo automotor proporcionando a melhoria nos atendimentos das demandas do município.",
+   "ar": [
+    "Transportes e rodovias",
+    "Habitação e urbanismo"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/4078",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE BARAO DO TRIUNFO",
+   "m": "BARAO DO TRIUNFO",
+   "vc": 56680.18,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Estruturação da patrulha agrícola mecanizada para prestação de serviços qualificada aos agricultores familiares que necessitem atividades mecanizadas para o incremento da produção. O equipamento adquirido será incluído no patrimônio do municipio com numeração e placa de identificação.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/3005",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE BARRA DO GUARITA",
+   "m": "BARRA DO GUARITA",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Contratação de oficineiros para realização de atividades socioeducativas, culturais e esportivas no CRAS.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2771",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "PREF MUN DE CACAPAVA DO SUL",
+   "m": "CACAPAVA DO SUL",
+   "vc": 50000.0,
+   "vi": "27/11/2026",
+   "vf": "26/11/2027",
+   "o": "Aquisição de materiais esportivos para escolinhas de futebol, vôlei e atividades escolares.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "24/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/3932",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "ASSOC EDUCADORA SAO CARLOS AESC",
+   "m": "CAPAO DA CANOA",
+   "vc": 119085.75,
+   "vi": "30/11/2026",
+   "vf": "30/11/2027",
+   "o": "Aquisição e Instalação de mobiliário técnico para melhorar fluxos, ergonomia e segurança no armazenamento da Farmácia.",
+   "ar": [
+    "Saúde"
+   ],
+   "as": "27/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2402",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE CHUI",
+   "m": "CHUI",
+   "vc": 100000.0,
+   "vi": "02/12/2026",
+   "vf": "01/12/2028",
+   "o": "Apoio e Desenvolvimento da Agricultura Familiar do Municipio.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "27/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/0788",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE EUGENIO DE CASTRO",
+   "m": "EUGENIO DE CASTRO",
+   "vc": 51257.14,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Viabilizar ações de Revitalização/Recuperação de Passeios Públicos Rua Ernesto Desordi no Município de Eugênio de Castro",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/4577",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE IBIRAIARAS",
+   "m": "IBIRAIARAS",
+   "vc": 0.0,
+   "vi": "01/12/2026",
+   "vf": "30/11/2031",
+   "o": "O Termo de Cooperação tem por objeto a execução das ações do Estado para o Fomento à Produção Animal, à Defesa Sanitária, à Zootecnia, à Inspeção e à Fiscalização de Produtos de Origem Animal, justificando-se pela necessidade de incrementar a realização dos serviços de inspeção sanitária e industrial de produtos de origem animal, e de fiscalização e defesa sanitária animal, no Município, por meio da Inspetoria de Defesa Agropecuária responsável pelo Município, atividades estas que se constituem na meta do presente Termo e serão diretamente supervisionadas pela Coordenadoria Regional responsável pela Região.",
+   "ar": [
+    "Tributário e fiscal",
+    "Agropecuária e rural",
+    "Economia, trabalho e empresas",
+    "Proteção animal"
+   ],
+   "as": "01/12/2026",
+   "tp": "",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/0090",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE IPE",
+   "m": "IPE",
+   "vc": 50000.0,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Pavimentação do Centro de Eventos, visando atender as necessidades de melhoria de infraestrutura turística e cultural.",
+   "ar": [
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2789",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "MUNICIPIO DE NAO ME TOQUE",
+   "m": "NAO-ME-TOQUE",
+   "vc": 80000.0,
+   "vi": "30/11/2026",
+   "vf": "29/11/2027",
+   "o": "Aquisição de 39 equipamentos para modernização de espaços esportivos e de lazer.",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2785",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "MUNICIPIO DE NOVO HAMBURGO",
+   "m": "NOVO HAMBURGO",
+   "vc": 100000.0,
+   "vi": "30/11/2026",
+   "vf": "29/11/2027",
+   "o": "Reforma Campo de Areia da Rua Sevilha, Bairro Canudo, Novo Hamburgo/RS",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "18/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2787",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "MUNICIPIO DE PARAISO DO SUL",
+   "m": "PARAISO DO SUL",
+   "vc": 100000.0,
+   "vi": "30/11/2026",
+   "vf": "31/05/2028",
+   "o": "Aquisição de 02Parques de Brinquedos Playground Infantil, destinados à Escola Carlos Altermann e Max Paulo Schlosser.",
+   "ar": [
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "18/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/0793",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE PORTO XAVIER",
+   "m": "PORTO XAVIER",
+   "vc": 51257.14,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Revitalização e Recuperação do Passeio Público da Praça Municipal Ferdinando Albino Wendt.",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/4115",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE PLANEJAMENTO GOVERNANCA E GESTAO",
+   "cv": "FUND INSTIT BRAS GEOGRAFIA E ESTATISTICA IBGE",
+   "m": "RIO DE JANEIRO",
+   "vc": 0.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2046",
+   "o": "instituir a cooperação dos partícipes, no âmbito de suas competências, para a realização de ações visando a elaboração do Sistema de Contas Regionais e do Produto Interno Bruto (PIB dos Municípios), segundo normas e recomendações internacionais, adaptadas ao plano estadual, em consonância com as práticas seguidas nas Contas Nacionais pelo IBGE e compatíveis entre todas as Unidades da Federação.",
+   "ar": [],
+   "as": "01/12/2026",
+   "tp": "",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/3544",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "HOSP ANA NERY SANTA CRUZ DO SUL",
+   "m": "RIO PARDO",
+   "vc": 2920295.87,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Reforma e Ampliação para implantação do Plano de Prevenção Contra Incêndio - PPCI",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2932",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "SANTA CASA DE MISERICORDIA",
+   "m": "SANTANA DO LIVRAMENTO",
+   "vc": 718000.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "INSTALAÇÃO DE USINA DE GERAÇÃO DE OXIGÊNIO PARA AMPLIAÇÃO DA CAPACIDADE DE PRODUÇÃO E ABASTECIMENTO DO HOSPITAL",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2838",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE SAO JERONIMO",
+   "m": "SAO JERONIMO",
+   "vc": 1845130.38,
+   "vi": "02/12/2026",
+   "vf": "02/06/2028",
+   "o": "Execução de obra de infraestrutura viária consistente na pavimentação asfáltica da Estrada Municipal Júlio César Redecker – Trecho 04, localizada entre os municípios de São Jerônimo e Arroio dos Ratos, visando atender às necessidades da comunidade na área de infraestrutura e mobilidade regional, por meio da execução de serviços de terraplenagem, drenagem pluvial, pavimentação asfáltica, sinalização viária e obras complementares, conforme projetos, memoriais descritivos, especificações técnicas, planilhas orçamentárias e legislação vigente.",
+   "ar": [
+    "Transportes e rodovias",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "02/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/4281",
+   "t": "Convênio",
+   "cc": "RG DO SUL SECRETARIA DE ESTADO DA CULTURA",
+   "cv": "MUNICIPIO DE SAO LUIZ GONZAGA",
+   "m": "SAO LUIZ GONZAGA",
+   "vc": 25000.0,
+   "vi": "01/12/2026",
+   "vf": "30/10/2027",
+   "o": "Realização do Show em Comemoração aos 400 Anos das Missões.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2813",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "MUNICIPIO DE SAPUCAIA DO SUL",
+   "m": "SAPUCAIA DO SUL",
+   "vc": 80000.0,
+   "vi": "30/11/2026",
+   "vf": "29/11/2027",
+   "o": "Contratação de Empresa para Aquisição de Playground em 4 Praças do Município.",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "23/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/2764",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "PREF MUN DE SEBERI",
+   "m": "SEBERI",
+   "vc": 80000.0,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Aquisição de grama sintética para revitalização da quadra esportiva na praça da Boca da Picada no municipio de Seberi/RS",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "C 2026/0966",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE TUPANCI DO SUL",
+   "m": "TUPANCI DO SUL",
+   "vc": 50000.0,
+   "vi": "30/11/2026",
+   "vf": "29/05/2028",
+   "o": "Promover o fortalecimento da patrulha agrícola por meio da aquisição de equipamentos para apoio às atividades agropecuár",
+   "ar": [
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3602",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "ASSOC DO GRUPO ESPORTIVO ESTRELA",
+   "m": "ARROIO DOS RATOS",
+   "vc": 150000.0,
+   "vi": "30/11/2026",
+   "vf": "29/12/2027",
+   "o": "O projeto ”Escola de Futebol Estrelas da Região Carbonífera” consiste na implantação e manutenção de uma escola gratuita de futebol de campo destinada ao atendimento em torno de 150 crianças e adolescentes, com idade entre 9 e 17 anos, prioritariamente jovens de baixa renda, estudantes da rede pública municipal e estadual de ensino, residentes no município de Arroio dos Ratos e nos demais municípios da Região Carbonífera do Rio Grande do Sul.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "24/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3743",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "GRUPO ARTES NATIVAS CARRETEIROS DA LIBERDADE",
+   "m": "FONTOURA XAVIER",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Fortalecer e ampliar as ações de valorização, preservação e difusão da cultura tradicionalista gaúcha desenvolvidas pelo GAN Carreteiros da Liberdade, por meio da contratação de apresentações e shows artístico-culturais, da aquisição de indumentárias gaúchas destinadas às atividades das invernadas artísticas e da contratação de professor de dança tradicional gaúcha para orientação, formação e aperfeiçoamento dos participantes.",
+   "ar": [
+    "Educação",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "01/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3786",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA SEGURANCA PUBLICA",
+   "cv": "FEIRA INDUSTRIAL, COMERCIAL, CULTURAL E AGROPE",
+   "m": "BOA VISTA DO BURICA",
+   "vc": 0.0,
+   "vi": "09/11/2026",
+   "vf": "09/11/2027",
+   "o": "O presente Acordo de Cooperação visa à conjugação de esforços entre os partícipes para o incremento nas atividades de policiamento ostensivo no evento FEICÁ/2026, a ser realizado no Centro de eventos do município Boa Vista do Buricá/RS, de acordo com o Plano de Trabalho que é parte integrante do presente instrumento.",
+   "ar": [
+    "Segurança pública",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "05/11/2026",
+   "tp": "Acordo Cooperação",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3928",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA SEGURANCA PUBLICA",
+   "cv": "GREMIO NAUTICO UNIAO",
+   "m": "PORTO ALEGRE",
+   "vc": 0.0,
+   "vi": "09/11/2026",
+   "vf": "15/11/2027",
+   "o": "O presente Acordo de Cooperação tem por objeto a conjugação de esforços entre os partícipes, com o fim de oportunizar aos Bombeiros Militares do CBMRS, bem como aos guarda-vidas civis temporários espaço para treinamentos aquáticos nas dependências do Clube, de acordo com o Plano de Trabalho que é parte integrante do presente instrumento.",
+   "ar": [
+    "Segurança pública",
+    "Economia, trabalho e empresas"
+   ],
+   "as": "09/11/2026",
+   "tp": "Acordo Cooperação",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3975",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOCIACAO DOS IDOSOS, APOSENTADOS E PENSIONIS",
+   "m": "TRAMANDAI",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Qualificação e manutenção dos atendimentos socioassistenciais das pessoas idosas em acolhimento.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/3982",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "VIA PRO DOACOES E TRANSPLANTES",
+   "m": "PORTO ALEGRE",
+   "vc": 199999.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Qualificar os atendimentos na Pousada Solidariedade por meio da aquisição de materiais permanentes.",
+   "ar": [
+    "Direitos humanos e minorias"
+   ],
+   "as": "30/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4051",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC DE ASSIST AO MENOR EM ONCOLOGIA AMO",
+   "m": "NOVO HAMBURGO",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Oferecer assistência complementar em oncopediatria a até 10 crianças e adolescentes em tratamento oncológico e/ou seus familiares, mediante atendimento multiprofissional nas áreas de psicologia, musicoterapia, nutrição e assistência social, bem como por meio das ações administrativas e estruturais necessárias à execução do projeto, no período de 6 (seis) meses, na sede da instituição, no Município de Novo Hamburgo/RS.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Saúde",
+    "Assistência social"
+   ],
+   "as": "02/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4163",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "SOC BENEF O BOM SAMARITANO",
+   "m": "CACHOEIRINHA",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Fortalecer e qualificar os atendimentos socioassistenciais para as pessoas com deficiência por meio de oficinas socioeducativas.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4175",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ABRIGO COLETIVO DE EDUCACAO E ASSIST SOCIAL",
+   "m": "PORTO ALEGRE",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Garantir a continuidade e ampliação do Serviço de Convivência e Fortalecimento de Vínculos para adolescentes e jovens por meio de oficinas socioeducativas.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Obras e infraestrutura"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4247",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "AMPARO SANTA CRUZ ORIONOPOLIS",
+   "m": "PORTO ALEGRE",
+   "vc": 100000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Fortalecimento das Ações de Abordagem Social e Inclusão Social do Amparo Santa Cruz.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4248",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC BENEFICENTE SAO FRANCISCO DE ASSIS",
+   "m": "SANTA ROSA",
+   "vc": 50000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Promover e qualificar os atendimentos socioassistenciais e socioeducativos por meio das realizações de oficinas.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4484",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "INSTITUICAO DE AMPARO E ASSIST AO IDOSO",
+   "m": "NOVO HAMBURGO",
+   "vc": 100000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Garantir a qualificação e a manutenção das atividades para pessoas idosas.",
+   "ar": [
+    "Pessoa idosa e com deficiência"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4611",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS AMIGOS EXCEP ARROIO GRANDE",
+   "m": "ARROIO GRANDE",
+   "vc": 235000.0,
+   "vi": "01/12/2026",
+   "vf": "30/11/2028",
+   "o": "do o Serviço de Proteção Social Especial de Media complexidade, para pessoas com Deficiência, Idosas e suas Familias, em conformidade com a política Nacional de Assistencia Social (PNAS), o Sistema Único de Assistência Social (SUAS) as normativas vigentes",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4640",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS AMIGOS DOS EXCEP DE CASCA",
+   "m": "CASCA",
+   "vc": 110000.0,
+   "vi": "01/12/2026",
+   "vf": "01/03/2028",
+   "o": "Executar o Serviço de Proteção Social Especial de Média Complexidade, para Pessoas com Deficiência, idosos e suas famílias, em conformidade com a Política Nacional de Assistência Social (PNAS), o Sistema Único de Assistência Social (SUAS) e as Normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4643",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC P A EXCEP DE JAGUARAO",
+   "m": "JAGUARAO",
+   "vc": 149987.31,
+   "vi": "01/12/2026",
+   "vf": "30/09/2028",
+   "o": "Executar o serviço de proteção social especial para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4646",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS E AMIGOS DOS EXCEPCIONAIS ERECHIM",
+   "m": "ERECHIM",
+   "vc": 40000.6,
+   "vi": "01/12/2026",
+   "vf": "01/03/2028",
+   "o": "Identificação do Obejto: Executar o serviço de proteção social Especial para pessoas com Deficiência, Idosos e suas famílias em conformidade com a Politica Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "01/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4652",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS AMIGOS EXCEPCIONAIS",
+   "m": "BOA VISTA DO BURICA",
+   "vc": 50000.0,
+   "vi": "01/12/2026",
+   "vf": "01/03/2028",
+   "o": "Executar o serviço de proteção social especial para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4662",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "ASSOC CROSS CLUBE SANTA CRUZ",
+   "m": "SANTA CRUZ DO SUL",
+   "vc": 100000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Realização do Festival Gaúcho de Motocross e Velocross Clube Santa Cruz no Parque de eventos de Santa Cruz do Sul/RS",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "02/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4666",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "APAE DE SAO VICENTE DO SUL",
+   "m": "SAO VICENTE DO SUL",
+   "vc": 100000.0,
+   "vi": "01/12/2026",
+   "vf": "01/05/2028",
+   "o": "Executar o serviço de proteção social especial para pessoas com deficiência, idosos e suas familias em conformidade com a Politica Nacional de Assistencia social ( PNAS) e Sistema único de Assistencia Social (SUAS) e normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "27/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4669",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC P A EXCEP DE TRAMANDAI",
+   "m": "TRAMANDAI",
+   "vc": 215379.0,
+   "vi": "01/12/2026",
+   "vf": "02/03/2029",
+   "o": "Executar o serviço de proteção social especial de média complexidade para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4681",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS",
+   "m": "SANTO ANTONIO DA PATRULHA",
+   "vc": 150000.0,
+   "vi": "01/12/2026",
+   "vf": "01/03/2029",
+   "o": "Executar o Serviço de Proteção Social Especial de Média Complexidade, para pessoas com Deficiência, Idosas e suas Famílias, em conformidade com a Política Nacional de Assistência Social (PNAS), o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4684",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS AMIGOS EXCEPCIONAIS JAGUARI",
+   "m": "JAGUARI",
+   "vc": 39905.76,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Executar o Serviço de Proteção Social Especial para pessoas com deficiência, idosos e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4686",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS EXCEP DE TRES PALMEIRAS",
+   "m": "TRES PALMEIRAS",
+   "vc": 79999.92,
+   "vi": "02/12/2026",
+   "vf": "02/03/2028",
+   "o": "Executar o serviço de proteção social especial de Média Complexidade, para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema único de Assistência Social (SUAS) e as normas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "30/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4688",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC PAIS AMIG EXCEPCIONAIS SAO PEDRO DO SUL",
+   "m": "SAO PEDRO DO SUL",
+   "vc": 90000.0,
+   "vi": "01/12/2026",
+   "vf": "01/03/2028",
+   "o": "Executar o serviço de prestação social especial para pessoas com deficiência, idosos, e suas famílias em conformidade com a Politica Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência social (SUAS)e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4689",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC P A EXCEP DE HERVAL",
+   "m": "HERVAL",
+   "vc": 251243.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Executar o Serviço de Proteção Social Especial de Média Complexidade, para pessoas com Deficiência, Idosas e suas Famílias, em conformidade com a Política Nacional de Assistência Social (PNAS), o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4692",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "APAE DE CAIBATE",
+   "m": "CAIBATE",
+   "vc": 94272.91,
+   "vi": "01/12/2026",
+   "vf": "01/06/2029",
+   "o": "Executar o Serviço de Proteção Especial de Média Complexidade, para pessoas com Deficiência, Idosas e suas Famílias, em conformidade com a política Nacional de Assistência Social (PNAS), o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4693",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS",
+   "m": "GRAMADO",
+   "vc": 40000.0,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Executar o serviço de proteção social especial para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "27/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4695",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS APAE",
+   "m": "INDEPENDENCIA",
+   "vc": 50000.0,
+   "vi": "01/12/2026",
+   "vf": "30/08/2028",
+   "o": "Executar o serviço de proteção social especial para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4699",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC P A EXCEPCIONAIS CRUZEIRO DO SUL",
+   "m": "CRUZEIRO DO SUL",
+   "vc": 80000.0,
+   "vi": "01/12/2026",
+   "vf": "30/10/2028",
+   "o": "Identificação do Objeto: Executar o Serviço de Proteção Social Especial para pessoas com Deficiência, Idosos e suas Famílias em conformidade com a Política Nacional de Assistência Social ( PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4706",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS",
+   "m": "CRISSIUMAL",
+   "vc": 40000.0,
+   "vi": "01/12/2026",
+   "vf": "01/03/2028",
+   "o": "Executar o Serviço de Proteção Social Especial de Media Complexidade, para Pessoas com Deficiência idosos e suas Famílias, em conformidade com a Política Nacional de Assistência Social (PNAS), o Sistema Único de Assistência Social (SUAS) e as Normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "27/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4715",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS D",
+   "m": "CAPAO DO LEAO",
+   "vc": 139999.12,
+   "vi": "01/12/2026",
+   "vf": "31/03/2028",
+   "o": "Executar o serviço de média complexidade nos moldes da tipificação das resoluções Nº 109,de 11 de Novembro de 2009 e N°13, de 13 de Maio de 2014 do Conselho Nacional de Assistência Social com a meta de no mínima 2688 atendimentos em 16 meses.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Assistência social"
+   ],
+   "as": "26/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4726",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC P A EXCEP DE TRES COROAS",
+   "m": "TRES COROAS",
+   "vc": 141192.0,
+   "vi": "02/12/2026",
+   "vf": "01/04/2029",
+   "o": "Executar o serviço de proteção social especial de Média complexidade, para pessoas com deficiência, idosas e suas famílias em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "30/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
+  {
+   "k": "P 2026/4730",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS DE QUA",
+   "m": "QUARAI",
+   "vc": 101670.53,
+   "vi": "01/12/2026",
+   "vf": "01/12/2027",
+   "o": "Executar o Serviço de Proteção Social Especial para Pessoas com Deficiência, Idosos e suas Famílias, em conformidade com a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) e as normativas vigentes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "01/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-03"
+  },
   {
    "k": "C 2026/1633",
    "t": "Convênio",
