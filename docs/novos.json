@@ -1,6 +1,62 @@
 {
- "gerado_em": "2026-12-05T14:59-03:00",
+ "gerado_em": "2026-12-06T14:52-03:00",
  "novos": [
+  {
+   "k": "C 2025/4996",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE ALEGRETE",
+   "m": "ALEGRETE",
+   "vc": 1800000.0,
+   "vi": "03/12/2026",
+   "vf": "26/05/2028",
+   "o": "Pavimentação Asfáltica da Av. Gentil Carlesso",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "26/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-06"
+  },
+  {
+   "k": "C 2025/4924",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE CORONEL BICACO",
+   "m": "CORONEL BICACO",
+   "vc": 48097.02,
+   "vi": "01/12/2026",
+   "vf": "30/11/2027",
+   "o": "Viabilizar Ações e melhoria e Manutenção na estrada vicinal nalocalidade esq. Mendonça no Município de Cel. Bicaco.",
+   "ar": [
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-06"
+  },
+  {
+   "k": "C 2025/5021",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE SAO JOSE DOS AUSENTES",
+   "m": "SAO JOSE DOS AUSENTES",
+   "vc": 1000000.0,
+   "vi": "27/11/2026",
+   "vf": "28/05/2028",
+   "o": "Pavimentação de acesso direto do ambulatório municipal à BR 285 para facitar chegada e saída de ambulancias.",
+   "ar": [
+    "Saúde",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "27/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-06"
+  },
   {
    "k": "C 2026/1013",
    "t": "Convênio",
