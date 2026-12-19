@@ -199,10 +199,27 @@ def main():
         for ano in anos:
             print(f"coletando {tipo} {ano}...")
             lista = coletar_ano(s, ano)
-            ja = sum(1 for x in por_chave.values() if x["t"] == tipo and x["a"] == ano)
+            antigos_ano = {k: x for k, x in por_chave.items() if x["t"] == tipo and x["a"] == ano}
+            ja = len(antigos_ano)
             if ja and len(lista) < ja * 0.85:
-                raise RuntimeError(f"{tipo} {ano}: o portal devolveu {len(lista)} e já temos {ja}; "
-                                   "abortando para não perder dados")
+                # Resultado incompleto: tenta de novo uma vez, com sessão nova, e junta os dois.
+                print(f"  ATENÇÃO: o portal devolveu {len(lista)} e já temos {ja}; tentando de novo", file=sys.stderr)
+                time.sleep(60)
+                s.abrir()
+                juntos = {x["k"]: x for x in lista}
+                juntos.update({x["k"]: x for x in coletar_ano(s, ano)})
+                lista = list(juntos.values())
+            if ja and len(lista) < ja * 0.85:
+                # Não aborta: os registros que o portal não devolveu continuam na base (por_chave é
+                # só atualizada, nunca podada). Só deixamos o aviso e o diagnóstico no log.
+                ausentes = set(antigos_ano) - {x["k"] for x in lista}
+                por_mun = {}
+                for k in ausentes:
+                    por_mun[antigos_ano[k]["m"] or "(sem município)"] = por_mun.get(antigos_ano[k]["m"] or "(sem município)", 0) + 1
+                top = sorted(por_mun.items(), key=lambda kv: -kv[1])[:15]
+                print(f"::warning::{tipo} {ano}: coleta incompleta ({len(lista)} de {ja} já conhecidos); "
+                      f"{len(ausentes)} ausentes, mantidos da base anterior", file=sys.stderr)
+                print(f"  municípios com mais ausentes: {top}", file=sys.stderr)
             for x in lista:
                 antigo = por_chave.get(x["k"])
                 if antigo is None:
