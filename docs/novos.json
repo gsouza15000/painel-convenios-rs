@@ -1,6 +1,2160 @@
 {
- "gerado_em": "2026-12-06T14:52-03:00",
+ "gerado_em": "2026-12-19T18:01-03:00",
  "novos": [
+  {
+   "k": "C 2026/1148",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE TURISMO",
+   "cv": "MUNICIPIO DE CARAA",
+   "m": "CARAA",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Contratação de serviço integrado de sinalização turística",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/1162",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE CANDIDO GODOI",
+   "m": "CANDIDO GODOI",
+   "vc": 94285.71,
+   "vi": "07/12/2026",
+   "vf": "05/12/2028",
+   "o": "Melhorias das Condições de Preparo e Manejo do solo para agricultura Familiar.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/1850",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "MUNICIPIO DE CAMPO NOVO",
+   "m": "CAMPO NOVO",
+   "vc": 92756.56,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "Aquisição de Equipamentos Esportivos e materiais para recuperação da Praça João Arbo visando proporcionar melhor utilização dos espaços, a vegetação já existente, atraindo assim a população a lugar agradável, dispondo também de um espaço para atividades físicas, descanso, socialização, praticamente no centro da cidade, a praça integra todos os elementos da sociedade e passa a ser também o lugar de articulação entre os diversos sociais. Voltada ao lazer contemplativo, convivência da população, lazer esportivo, recreação infantil e lazer cultural. A praça contribui para a interação das atividades humanas e de meio ambiente, já que guardam grandes quantidades de árvores, arbustos e bom gramado ajudando a cidade manter-se verde, oferecendo sombra para o local e, ainda, mantém a beleza da área de lazer, nela se encontram marcos históricos do município é a primeira praça de Campo Novo.",
+   "ar": [
+    "Ambiental",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "08/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/1930",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE DOM FELICIANO",
+   "m": "DOM FELICIANO",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "09/12/2028",
+   "o": "Apoio e Estruturação das Coperativas Familiares da Agricultura Familiar do Município",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2195",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE SAO JERONIMO",
+   "m": "SAO JERONIMO",
+   "vc": 100000.0,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "PAVIMENTAÇÃO NA RUA HÉLIO ANTÔNIO DA SILVA, MELHORANDO AS CONDIÇÕES DE TRAFEGABILIDADE E ACESSIBILIDADE.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2219",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE NOVO MACHADO",
+   "m": "NOVO MACHADO",
+   "vc": 988071.96,
+   "vi": "04/12/2026",
+   "vf": "04/12/2027",
+   "o": "Construir galerias de drenagem pluvial em estradas vicinais do interior do Município de Novo Machado, visando atender às necessidades de recuperação e melhoria da infraestrutura afetada pelo evento climático extremo ocorrido em 2024, conforme decreto de emergencia nº 1917/2024 datado em 03 de maio de 2024, com chuvas intensas que comprometeu a capacidade de escoamento das águas pluviais e causou danos à malha viária rural.",
+   "ar": [
+    "Ambiental",
+    "Água e saneamento",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2414",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE BARRA DO RIBEIRO",
+   "m": "BARRA DO RIBEIRO",
+   "vc": 40000.0,
+   "vi": "09/12/2026",
+   "vf": "09/12/2027",
+   "o": "Pretende adquirir através da Consulta Popular25/26,reforma da estrutura da feira do produtor e instalação em outro local",
+   "ar": [
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2473",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE AMARAL FERRADOR",
+   "m": "AMARAL FERRADOR",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Custeio de horas-máquina de retroescavadeira proporcionando melhorias de infraestrutura urbana.",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2483",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE CANOAS",
+   "m": "CANOAS",
+   "vc": 127499.76,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "Implementação de sistema agroalimentar agroecológico comunitário em meio urbano, composto por horta comunitária,pomar e horto medicinal.",
+   "ar": [
+    "Ambiental",
+    "Saúde",
+    "Agropecuária e rural",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura",
+    "Assistência social"
+   ],
+   "as": "10/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2593",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE SAO DOMINGOS DO SUL",
+   "m": "SAO DOMINGOS DO SUL",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "13/12/2028",
+   "o": "Fortalecimento das Ações de Educação Ambiental, Biodiversidade e Incentivar Práticas Sustentáveis no Município",
+   "ar": [
+    "Ambiental",
+    "Educação",
+    "Agropecuária e rural",
+    "Obras e infraestrutura"
+   ],
+   "as": "10/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2682",
+   "t": "Convênio",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "MUNICIPIO DE TAPES",
+   "m": "TAPES",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "Esterilização cirúrgica e microchipagem de no mínimo de 205, caninos e felinos, machos e fêmeas.",
+   "ar": [
+    "Ambiental",
+    "Saúde"
+   ],
+   "as": "10/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2768",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE CORONEL BARROS",
+   "m": "CORONEL BARROS",
+   "vc": 51428.57,
+   "vi": "07/12/2026",
+   "vf": "07/12/2027",
+   "o": "melhoria das agroindústrias familiares conforme plano de trablho.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Economia, trabalho e empresas",
+    "Obras e infraestrutura"
+   ],
+   "as": "02/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4492",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE AGUDO",
+   "m": "AGUDO",
+   "vc": 167908.08,
+   "vi": "15/12/2026",
+   "vf": "14/06/2028",
+   "o": "Implantação de rede de distribuição e ligações domiciliares de água na comunidade Cinco Esquinas, em Agudo/RS",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/5005",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE ARAMBARE",
+   "m": "ARAMBARE",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de tubos para drenagem pluvial da Rua Gustavo E Xavier, proporcionando melhorias no escoamento das águas.",
+   "ar": [
+    "Água e saneamento",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3990",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "MUNICIPIO DE AUREA",
+   "m": "AUREA",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "09/12/2028",
+   "o": "Estruturação da infraestrutura para produção de hortaliças por meio de implantação de estufas.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Obras e infraestrutura"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4090",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE CACAPAVA DO SUL",
+   "m": "CACAPAVA DO SUL",
+   "vc": 80000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de veículo zero quilômetro para apoio ao acompanhamento pedagógico e gestão das unidades escolares.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Transportes e rodovias",
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4294",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE CACAPAVA DO SUL",
+   "m": "CACAPAVA DO SUL",
+   "vc": 150000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Pavimentação de via urbana em Caçapava do Sul / RS",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3309",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "HOSP ANA NERY SANTA CRUZ DO SUL",
+   "m": "CACHOEIRINHA",
+   "vc": 3291366.68,
+   "vi": "14/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição e instalação de equipamentos para suprir necessidades técnicas, beneficiando pacientes SUS",
+   "ar": [
+    "Saúde"
+   ],
+   "as": "11/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4572",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "MUNICIPIO DE CACIQUE DOBLE",
+   "m": "CACIQUE DOBLE",
+   "vc": 200000.0,
+   "vi": "11/12/2026",
+   "vf": "10/06/2028",
+   "o": "OBRAS DE EXECUÇÃO DE REDES DE DISTRIBUIÇÃO DE ÁGUAS NAS COMUNIDADE SÃO JUDAS TADEU",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "11/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4419",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "MUNICIPIO DE CAMARGO",
+   "m": "CAMARGO",
+   "vc": 158253.24,
+   "vi": "09/12/2026",
+   "vf": "07/06/2028",
+   "o": "Construção e ampliação de rede de abastecimento de água nas localidades de Povoado Baixo e Linha Macuco, no Município de",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3722",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "ASSOC EDUCADORA SAO CARLOS AESC",
+   "m": "CAPAO DA CANOA",
+   "vc": 324206.0,
+   "vi": "04/12/2026",
+   "vf": "03/12/2027",
+   "o": "Reforma Farmácia Hospitalar para adequação as normas sanitárias vigentes.",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura"
+   ],
+   "as": "27/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3323",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE CAPELA DE SANTANA",
+   "m": "CAPELA DE SANTANA",
+   "vc": 60492.88,
+   "vi": "09/12/2026",
+   "vf": "08/12/2027",
+   "o": "“Fortalecimento da Agricultura Familiar no combate a estiagem”.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3103",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE TURISMO",
+   "cv": "MUNICIPIO DE CATUIPE",
+   "m": "CATUIPE",
+   "vc": 51428.57,
+   "vi": "15/12/2026",
+   "vf": "15/12/2027",
+   "o": "ELABORAÇÃO DE PROJETO EXECUTIVO DE REVITALIZAÇÃO DA PRAÇA CECILIANO M.. VIEIRA COM FOCO NO CRIAÇÃO DE PARQUE TEMATICO",
+   "ar": [
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3128",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "FUND UNIVERSIDADE DE CAXIAS DO SUL",
+   "m": "CAXIAS DO SUL",
+   "vc": 2724444.5,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "Reforma e Adequação do Setor de Hemodiálise de Caxias do Sul",
+   "ar": [
+    "Saúde",
+    "Obras e infraestrutura"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4072",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE CERRO GRANDE DO SUL",
+   "m": "CERRO GRANDE DO SUL",
+   "vc": 30769.23,
+   "vi": "07/12/2026",
+   "vf": "07/12/2027",
+   "o": "Estruturação da patrulha agrícola mecanizada para prestação de serviços qualificada aos agricultores familiares que necessitem atividades mecanizadas para o incremento da produção.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Obras e infraestrutura"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3853",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE CRUZALTENSE",
+   "m": "CRUZALTENSE",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "Implantação de pergolados visando melhorias em espaços publicos do Municipio.",
+   "ar": [
+    "Habitação e urbanismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4592",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "MUNICIPIO DE DILERMANDO DE AGUIAR",
+   "m": "DILERMANDO DE AGUIAR",
+   "vc": 167558.09,
+   "vi": "15/12/2026",
+   "vf": "14/06/2028",
+   "o": "Construção de rede de abastecimento de água na localidade Rincão do Pinheiro",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3820",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE TURISMO",
+   "cv": "MUNICIPIO DE DOIS IRMAOS",
+   "m": "DOIS IRMAOS",
+   "vc": 170238.1,
+   "vi": "15/12/2026",
+   "vf": "15/12/2027",
+   "o": "Viabilizar a estruturação e disponibilização de ornamentos para as festividades municipais promovidas e/ou apoiadas pelo Município de Dois Irmãos.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4233",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE ERVAL GRANDE",
+   "m": "ERVAL GRANDE",
+   "vc": 200000.0,
+   "vi": "15/12/2026",
+   "vf": "15/06/2028",
+   "o": "Construção de rede de abastecimento de água na localidade de Linha Toldo, Erval Grande/RS.",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4306",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "HOSP SANTO ANTONIO DE ESTACAO",
+   "m": "ESTACAO",
+   "vc": 685223.0,
+   "vi": "07/12/2026",
+   "vf": "07/12/2027",
+   "o": "Aquisição para instalação de sistema de climatização na emergência estabelecidos pela NBR 7256/2022.",
+   "ar": [
+    "Ambiental",
+    "Saúde",
+    "Reconstrução e calamidade"
+   ],
+   "as": "03/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3988",
+   "t": "Convênio",
+   "cc": "RG DO SUL SECRETARIA DE ESTADO DA CULTURA",
+   "cv": "MUNICIPIO DE ESTEIO",
+   "m": "ESTEIO",
+   "vc": 110000.0,
+   "vi": "04/12/2026",
+   "vf": "31/01/2027",
+   "o": "Promover a realização do Carnaval Popular de Esteio, assegurando acesso gratuito à cultura e ao lazer.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "03/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4166",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE FONTOURA XAVIER",
+   "m": "FONTOURA XAVIER",
+   "vc": 37142.86,
+   "vi": "09/12/2026",
+   "vf": "09/12/2027",
+   "o": "Melhoria das condições de preparo e manejo do solo para a agricultura familiar.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "04/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/0829",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE FORTALEZA DOS VALOS",
+   "m": "FORTALEZA DOS VALOS",
+   "vc": 125701.01,
+   "vi": "15/12/2026",
+   "vf": "15/12/2027",
+   "o": "Pavimentação com blocos intertravados- Rua David Jose Scapin, coordenadas Lat 28°47‘02.14‘‘S, Long 53°14‘11.61‘‘0",
+   "ar": [
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3084",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE GARRUCHOS",
+   "m": "GARRUCHOS",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "Fortalecer a rede de Proteção Social Básica junto ao CRAS do Município de Garruchos",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3761",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE GRAMADO",
+   "m": "GRAMADO",
+   "vc": 210000.0,
+   "vi": "10/12/2026",
+   "vf": "09/12/2028",
+   "o": "Fortalecimento da agricultura familiar com aquisição de compra de um veículo.",
+   "ar": [
+    "Ambiental",
+    "Transportes e rodovias",
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4586",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE GRAMADO DOS LOUREIROS",
+   "m": "GRAMADO DOS LOUREIROS",
+   "vc": 195041.09,
+   "vi": "07/12/2026",
+   "vf": "05/06/2028",
+   "o": "O projeto a ser executado no Município de Gramado dos Loureiros/RS, visa a construção de rede de água",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "07/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3325",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE GRAVATAI",
+   "m": "GRAVATAI",
+   "vc": 100000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de Controlador Eletrônico de Tráfego Semafórico CD 300.",
+   "ar": [
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3712",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "ASSOC HOSP DE CARIDADE IJUI",
+   "m": "IJUI",
+   "vc": 1190876.0,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Aquisição e Instalação de equipamentos para sala de recuperação pós-anestésica e qualificação do parque tecnologico",
+   "ar": [
+    "Saúde",
+    "Ciência, tecnologia e inovação",
+    "Obras e infraestrutura"
+   ],
+   "as": "03/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3768",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE TURISMO",
+   "cv": "MUNICIPIO DE IRAI",
+   "m": "IRAI",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Revitalização da Iluminação do Balneário Municipal Oswaldo Cruz de Iraí/RS",
+   "ar": [
+    "Energia",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4779",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE LAGOA DOS TRES CANTOS",
+   "m": "LAGOA DOS TRES CANTOS",
+   "vc": 125701.71,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "Pavimentação de estrada que dá acesso a área industrial - ERS 332 , proporcionando melhorias na mobilidade.",
+   "ar": [
+    "Transportes e rodovias",
+    "Economia, trabalho e empresas",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3112",
+   "t": "Convênio",
+   "cc": "RG DO SUL SECRETARIA DE ESTADO DA CULTURA",
+   "cv": "PREF MUN DE MARATA",
+   "m": "MARATA",
+   "vc": 100000.0,
+   "vi": "08/12/2026",
+   "vf": "07/12/2027",
+   "o": "Aquisição de trajes para o grupo de danças folclóricas do município de Maratá",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "06/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3508",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE MATA",
+   "m": "MATA",
+   "vc": 100000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de equipamentos para modernizar e qualificar os serviços de limpeza urbana no município de Mata.",
+   "ar": [
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4581",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "MUNICIPIO DE MONTAURI",
+   "m": "MONTAURI",
+   "vc": 200000.0,
+   "vi": "15/12/2026",
+   "vf": "14/06/2028",
+   "o": "Construção e ampliação de rede de abastecimento de água nas Loteamento São José, Município de Montauri/RS.",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4555",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE NOVO BARREIRO",
+   "m": "NOVO BARREIRO",
+   "vc": 190341.15,
+   "vi": "07/12/2026",
+   "vf": "07/12/2027",
+   "o": "Execução de rede de abastecimento de água nas localidades da Linha Jahn, Linha Poço Preto e bairro Cohab",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "07/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/0371",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "MUNICIPIO DE PIRATINI",
+   "m": "PIRATINI",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Instalação de câmeras de segurança em escolas municipais, visando inibir condutas inadequadas por alunos e professores.",
+   "ar": [
+    "Educação",
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4668",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE PLANALTO",
+   "m": "PLANALTO",
+   "vc": 200000.0,
+   "vi": "11/12/2026",
+   "vf": "10/06/2028",
+   "o": "Construção de rede de abastecimento de água na localidade Linha Santo Antônio, no município de Planalto/RS",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "11/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3102",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE ROLADOR",
+   "m": "ROLADOR",
+   "vc": 100000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Revitalização Parque Infantil e Playground da Praça Pompilho de Oliveira Peixoto visando melhorar o lazer das crianças.",
+   "ar": [
+    "Infância e juventude",
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3104",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE ROLADOR",
+   "m": "ROLADOR",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "13/12/2027",
+   "o": "Implantação de Passeio Público na Avenida João Batista, melhorando a trafegabilidade e a segurança dos pedestres.",
+   "ar": [
+    "Habitação e urbanismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4303",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "FUNDACAO HOSPITALAR DE ROLANTE",
+   "m": "ROLANTE",
+   "vc": 710695.19,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "O projeto consiste na primeira fase da troca do telhado antigo da entidade.",
+   "ar": [
+    "Saúde"
+   ],
+   "as": "10/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3004",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE SANTA MARIA",
+   "m": "SANTA MARIA",
+   "vc": 100000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de Quadriciclos para a Guarda Municipal, proporcionando melhorias na Segurança Pública.",
+   "ar": [
+    "Segurança pública",
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4729",
+   "t": "Convênio",
+   "cc": "RG DO SUL SECRETARIA DE ESTADO DA CULTURA",
+   "cv": "MUNICIPIO DE SANTA VITORIA DO PALMAR",
+   "m": "SANTA VITORIA DO PALMAR",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "14/12/2027",
+   "o": "Contratação de serviço especializado de instrutor para ministrar aulas de Danças Tradicionalistas Gaúchas.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "14/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2835",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE SAO BORJA",
+   "m": "SAO BORJA",
+   "vc": 950000.0,
+   "vi": "10/12/2026",
+   "vf": "10/04/2028",
+   "o": "Implantação do Centro Dia para Pessoas Idosas por meio de obra de construção para oferta de cuidados socioassistenciais.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Obras e infraestrutura",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3498",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "IRMANDADE DA SANTA CASA DE CARIDADE",
+   "m": "SAO GABRIEL",
+   "vc": 2254000.0,
+   "vi": "04/12/2026",
+   "vf": "04/12/2027",
+   "o": "Aquisição e instalação de um tomógrafo beneficiando usuários do SUS.",
+   "ar": [
+    "Saúde"
+   ],
+   "as": "03/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4656",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "MUNICIPIO DE SAO JERONIMO",
+   "m": "SAO JERONIMO",
+   "vc": 36666.67,
+   "vi": "09/12/2026",
+   "vf": "07/06/2028",
+   "o": "Promover o manejo e conservação do solo no município de São Jerônimo/RS, para o atendimento de no mínimo 30 agricultores",
+   "ar": [
+    "Agropecuária e rural",
+    "Reconstrução e calamidade"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4560",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE SAO JOAO DA URTIGA",
+   "m": "SAO JOAO DA URTIGA",
+   "vc": 99193.76,
+   "vi": "15/12/2026",
+   "vf": "14/06/2028",
+   "o": "Construção de rede de abastecimento de água na localidade Linha Ventura",
+   "ar": [
+    "Água e saneamento",
+    "Agropecuária e rural",
+    "Obras e infraestrutura",
+    "Reconstrução e calamidade"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3097",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "HOSP SAO LUIZ GONZAGA",
+   "m": "SAO LUIZ GONZAGA",
+   "vc": 2000000.0,
+   "vi": "03/12/2026",
+   "vf": "03/12/2027",
+   "o": "Aquisição de equipamento e material permanente para unidade de atenção especializada em saúde",
+   "ar": [
+    "Saúde"
+   ],
+   "as": "01/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4761",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "MUNICIPIO DE SAO PEDRO DAS MISSOES",
+   "m": "SAO PEDRO DAS MISSOES",
+   "vc": 100000.0,
+   "vi": "10/12/2026",
+   "vf": "09/12/2027",
+   "o": "Apoiar financeiramente ações de proteção social básica voltadas ao atendimento de famílias em situação de vulnerabilidad",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3543",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "GRUPO HOSPITALAR SAO ROQUE",
+   "m": "SAO PEDRO DO SUL",
+   "vc": 100000.0,
+   "vi": "02/12/2026",
+   "vf": "02/12/2027",
+   "o": "Aquisição e Instalação de um Ventilador Pulmonar e um Ventilador Pulmonar de Transporte",
+   "ar": [
+    "Saúde",
+    "Transportes e rodovias"
+   ],
+   "as": "30/11/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/2945",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO URBANO E METROPO",
+   "cv": "PREF MUN DE SAO VALENTIM",
+   "m": "SAO VALENTIM",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "14/12/2027",
+   "o": "Aquisição de Placas e Sinalizações de Pintura, proporcionando melhorias do Perímetro Urbano.",
+   "ar": [
+    "Habitação e urbanismo"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4113",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO RURAL",
+   "cv": "PREF MUN DE SAO VICENTE DO SUL",
+   "m": "SAO VICENTE DO SUL",
+   "vc": 107142.85,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "Estruturação da Patrulha Agrícola do Município de São Vicente do Sul, conforme plano de trabalho.",
+   "ar": [
+    "Ambiental",
+    "Agropecuária e rural",
+    "Economia, trabalho e empresas",
+    "Obras e infraestrutura"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4217",
+   "t": "Convênio",
+   "cc": "SECRETARIA DA AGRIC PEC PROD SUST E IRRIGACAO",
+   "cv": "PREF MUN DE SAO VICENTE DO SUL",
+   "m": "SAO VICENTE DO SUL",
+   "vc": 94848.49,
+   "vi": "11/12/2026",
+   "vf": "10/06/2028",
+   "o": "Fortalecer as políticas públicas de apoio à agricultura, ampliando o acesso a tecnologias e equipamentos agrícolas.",
+   "ar": [
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Ciência, tecnologia e inovação",
+    "Reconstrução e calamidade"
+   ],
+   "as": "10/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3948",
+   "t": "Convênio",
+   "cc": "RIO GRANDE DO SUL SECRETARIA DA SAUDE",
+   "cv": "FUND HOSPL PIO XII",
+   "m": "SEBERI",
+   "vc": 700000.0,
+   "vi": "04/12/2026",
+   "vf": "04/12/2027",
+   "o": "Aquisição e Instalação de equipamento de climatização e mob. para o Centro de Especialidades da Mulher e da Criança.",
+   "ar": [
+    "Ambiental",
+    "Mulher e combate à violência",
+    "Infância e juventude",
+    "Saúde"
+   ],
+   "as": "02/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/4657",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE HABITACAO E REG FUNDIARIA",
+   "cv": "PREF MUN DE SEVERIANO DE ALMEIDA",
+   "m": "SEVERIANO DE ALMEIDA",
+   "vc": 200000.0,
+   "vi": "15/12/2026",
+   "vf": "13/06/2028",
+   "o": "Execução de rede de abastecimento de água na localidade de Linha Antas",
+   "ar": [
+    "Água e saneamento",
+    "Habitação e urbanismo",
+    "Assuntos registrais"
+   ],
+   "as": "15/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "C 2026/3198",
+   "t": "Convênio",
+   "cc": "SECRETARIA DE JUSTICA CIDADANIA E DIREITOS HUM",
+   "cv": "MUNICIPIO DE TRAMANDAI",
+   "m": "TRAMANDAI",
+   "vc": 75000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Aquisição de bens materiais (equipamentos de informática, mobiliário, equipamentos de proteção e acolhimento) necessários para estruturar adequadamente as instalações do Conselho Tutelar, visando melhorar a qualidade, agilidade e efetividade dos atendimentos prestados a crianças e adolescentes em situação de vulnerabilidade ou violação de direitos.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Assistência social"
+   ],
+   "as": "09/12/2026",
+   "tp": "Voluntária",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/1444",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "ASSOC TE AMO BICHO DE TRAMANDAI",
+   "m": "TRAMANDAI",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Ambiental",
+    "Proteção animal"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/1510",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "ASSOCIACAO DE DEFESA E PROTECAO AOS ANIMAIS",
+   "m": "SAO LEOPOLDO",
+   "vc": 149969.28,
+   "vi": "15/12/2026",
+   "vf": "15/12/2027",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Ambiental",
+    "Proteção animal"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/2152",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS",
+   "m": "SAO LEOPOLDO",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "10/02/2027",
+   "o": "Pintura da fachada e esquadrias do imóvel sede da APAE de São Leopoldo através da contratação de empresa que realize os serviços necessários, com fornecimento de material, no prédio localizado na Av. Theodomiro da Fonseca, n° 290, esquina com Av. João Corrêa, no Centro. Com esta obra estaremos visando o público interno (40 funcionários) e externo (307 atendidos de idades variadas, e seus familiares, a maioria em situação de vulnerabilidade econômica).",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Economia, trabalho e empresas",
+    "Habitação e urbanismo",
+    "Obras e infraestrutura",
+    "Assistência social"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/2490",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC DE PAIS E AMIGOS DOS EXCEPCIONAIS GETULI",
+   "m": "GETULIO VARGAS",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "25/12/2027",
+   "o": "Contratação de um profissional Assistente Social, com a finalidade de realizar acompanhamento, acolhimento e escuta especializada de forma sistemática a usuários e seus familiares visando a ampliação do acesso a direitos e beneficios sociais, fortalecimento da função protetiva da família e promoção de estratégias de enfrentamento às situações de vulnerabilidade sociais. As ações serão desenvolvidas nas dependências da APAE, bem como por meio de visitas domiciliares. O público-alvo compreende pessoas com deficiência intelectual e múltipla, nas diferentes faixas etárias atendidas pela entidade, bem como suas famílias, predominantemente inseridas contextos de vulnerabilidade e risco social.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Ciência, tecnologia e inovação",
+    "Obras e infraestrutura",
+    "Assistência social"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/2513",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC MUN DE DEFICIENTES FISICOS AMDEF",
+   "m": "FARROUPILHA",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Realização de serviços continuados de apoio psicossocial por meio de grupos terapêuticos presenciais, em espaço acessível, destinados a pessoas com deficiência física e seus familiares/cuidadores vinculados à Associação Municipal de Deficientes Físicos (Amdef), contemplando encontros quinzenais ao longo de 12 (doze) meses, conduzidos por profissionais de psicologia, com vistas ao fortalecimento da saúde mental, promoção do apoio familiar e melhoria da qualidade de vida dos participantes.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Saúde",
+    "Ciência, tecnologia e inovação"
+   ],
+   "as": "30/11/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/2797",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC P A EXCEP DE SARANDI",
+   "m": "SARANDI",
+   "vc": 50000.0,
+   "vi": "01/01/0100",
+   "vf": "16/12/2027",
+   "o": "O projeto consiste no custeio de um profissional de fisioterapia para atuar no serviço de habilitação e reabilitação na APAE de Sarandi.O objetivo é realizar o atendimento clínico especializado para crianças, adolescentes e adultos, promovendo a melhoria da funcionalidade e autonomia dos pacientes atendidos pela entidade.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Saúde",
+    "Transportes e rodovias"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/2959",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC COM GRUPO CULTURAL REPUBLICA NEGRA",
+   "m": "SANTANA DO LIVRAMENTO",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "O projeto promoverá formação técnica e cultural em tranças afro para 40 mulheres e jovens (15 a 45 anos) em vulnerabilidade em Santana do Livramento/RS. Através de oficinas teóricas e práticas na sede do Grupo República Negra, visa o empoderamento e autonomia financeira. O recurso custeará integralmente a execução, desde equipamentos e insumos até instrutoras e solenidade de formatura com certificação e coquetel. A gestão será realizada pela presidência da entidade sem ônus ao projeto.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Mulher e combate à violência",
+    "Infância e juventude",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "09/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3093",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "SRD SEM RACA DEFINIDA",
+   "m": "CAXIAS DO SUL",
+   "vc": 100000.0,
+   "vi": "01/01/0100",
+   "vf": "09/06/2028",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Proteção animal"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3194",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC MOVIMENTO NEGRO SOL NASCENTE",
+   "m": "ROSARIO DO SUL",
+   "vc": 50000.0,
+   "vi": "15/12/2026",
+   "vf": "11/12/2027",
+   "o": "O projeto RenascER tem como objetivo equipar a sede da Associação Movimento Negro Sol Nascente com materiais que apoiarão a realização de cursos, eventos e atividades de inclusão e capacitação. A associação atua na promoção do empoderamento da comunidade negra, e a aquisição desses materiais permitirá oferecer melhores condições de formação, inclusão digital e geração de renda. Vamos adquirir e instalar equipamentos como notebooks, impressoras, mesas, cadeiras, ar-condicionado, um projetor, uma prensa térmica, entre outros. Esses itens serão utilizados para estruturar a sede e potencializar as ações da associação. Iniciaremos com a cotação dos itens, definindo os fornecedores, realizaremos as compras em etapas, e depois a montagem e organização na sede. Haverá também uma capacitação para os membros utilizarem os equipamentos. As atividades serão realizadas na sede da Associação Movimento Negro Sol Nascente, localizada em área urbana, em uma sala cedida pela prefeitura municipal um espaço central para a comunidade. O público-alvo são jovens e adultos da comunidade, especialmente aqueles em situação de vulnerabilidade, que buscam oportunidades de qualificação e inserção no mercado",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3293",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ACESSO CIDADANIA E DIREITOS HUMANOS",
+   "m": "PORTO ALEGRE",
+   "vc": 80000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Promover o fortalecimento institucional, jurídico, territorial e socioambiental das comunidades tradicionais do Litoral Norte do Rio Grande do Sul, mediante assessoria técnica e jurídica especializada, formação comunitária, produção de diagnósticos territoriais participativos, elaboração de instrumentos de defesa de direitos e apoio ao acesso às políticas públicas, junto a quatro comunidades tradicionais do Litoral Norte do Rio Grande do Sul, envolvendo aproximadamente 100 participantes diretos, por meio de oficinas, assessoria jurídica coletiva, levantamentos territoriais participativos e elaboração de diagnóstico territorial.",
+   "ar": [
+    "Ambiental",
+    "Direitos humanos e minorias",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3302",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASS DE AMPARO A MENINOS ASSISTIDOS STA CECILIA",
+   "m": "VACARIA",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Aquisição e oferta de gêneros alimentícios para preparo de refeições diárias, com execução de ações socioeducativas no contraturno escolar, realizadas na sede e núcleo 2 da entidade, destinadas a 500 crianças e adolescentes de 5 a 14 anos em situação de vulnerabilidade social, promovendo desenvolvimento integral por meio de atividade pedagógicas, culturais e esportivas.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3506",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "ASSOC CAO DA GUARDA",
+   "m": "PORTO ALEGRE",
+   "vc": 150000.0,
+   "vi": "01/01/0100",
+   "vf": "10/12/2027",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Ambiental",
+    "Proteção animal"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3542",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "LIGA FEMININA DE COMBATE AO CANCER DE CONSTANT",
+   "m": "CONSTANTINA",
+   "vc": 50000.0,
+   "vi": "01/01/0100",
+   "vf": "16/12/2027",
+   "o": "Promover ações educativas de prevenção ao câncer de mama e de próstata durante os meses de outubro e novembro através de rodas de conversa, distribuição de material informativo e mobilização comunitária. O projeto busca quebrar tabus, incentivar autoexame e a consulta médica regular, reforçando que cuidar da saúde é um ato amor à família. Um convite ao cuidado para homens e mulheres da comunidade. ? de A Prevenção ao público masculino através de exames de PSA (sangue) e Toque Retal (por profissional urologista); Para o público feminino a realização e ECOGRAFIA MAMÁRIA como exame complementar no diagnóstico de câncer de mama. Campanha educativas em visitas as escola e grupos organizados; Campanha de visual com camisetas de divulgação. O foco da ação será nos meses de outubro e novembro de 2026.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Mulher e combate à violência",
+    "Saúde",
+    "Educação"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3550",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "ASSOCIACAO PROTETORA DOS ANIMAIS DE SALDANHA M",
+   "m": "SALDANHA MARINHO",
+   "vc": 50000.0,
+   "vi": "01/01/0100",
+   "vf": "07/12/2027",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Ambiental",
+    "Proteção animal"
+   ],
+   "as": "07/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3617",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "LIGA HAMBURGUENSE DE HANDEBOL",
+   "m": "NOVO HAMBURGO",
+   "vc": 149968.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "Projeto de Iniciação Esportiva com o propósito de fomentar a prática do Handebol direcionado ao atendimento de cerca de 150 jovens de baixa renda, alunos da EMEB Marta Wartenberg no Bairro Canudos, da Rede Pública Municipal de Novo Hamburgo e da EMEB João Belchior Marques Goulart na Vila Brás, da Rede Pública de São Leopoldo, regiões definidas nos territórios de violência do Programa RS Seguro. As atividades serão desenvolvidas no contraturno escolar e serão planejadas e executadas por Professores registrados no Conselho Regional de Educação Física do Rio Grande do Sul (CREF/RS). Serão 03 turmas por escola com 25 alunos cada uma, uma aula por semana para cada turma, com duração de 90 minutos. No total serão 06 aulas semanais, 24 aulas mensais, 288 aulas anuais, 150 atendimentos diretos semanais, 600 atendimentos diretos mensais e 7.200 atendimentos diretos anuais.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Consumidor e serviços",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3620",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "FEDERACAO GAUCHA DE JUDO",
+   "m": "PORTO ALEGRE",
+   "vc": 149450.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "O Projeto Ippon para a Vida apresenta como finalidade democratizar e viabilizar a prática da modalidade judô para crianças e jovens do Município de Porto Alegre. Ao todo serão atendidas 120 crianças no contraturno escolar.Local: Escola Estadual de Ensino Fundamental Dr. Gustavo Armbrust à Rua Prof. Emílio Kemp, 65 - Jardim Itu Porto Alegre - RS, 91380-380",
+   "ar": [
+    "Infância e juventude",
+    "Saúde",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3634",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "ASSOC CRISTA DE MOCOS DO RIO GRANDE DO SUL",
+   "m": "PORTO ALEGRE",
+   "vc": 137020.18,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Atividades de iniciação, aprendizagem e aperfeiçoamento da natação de forma contínua, progressiva e inclusiva, destinadas à formação integral de 32 beneficiários, crianças e adolescentes oriundos da rede pública de ensino. O produto final consiste na formação esportiva e cidadã dos participantes, com desenvolvimento de habilidades motoras aquáticas e prevenção de afogamentos, incluindo controle respiratório, flutuação, deslocamentos, auto salvamento e procedimentos básicos de segurança no meio aquático. O projeto também promove valores de convivência, cooperação, autonomia e responsabilidade, contribuindo para a democratização do acesso ao esporte, a formação de base esportiva e o impacto social positivo na comunidade.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3642",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "FEDERACAO GAUCHA DE TAEKWON DO",
+   "m": "PORTO ALEGRE",
+   "vc": 150000.0,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Através do Taekwondo incluindo Paratqekwondo e toda sua filosofia, a Federação Gaúcha de Taekwondo, visando oportunizar às crianças e adolescentes , de Escola públicas busca desenvolver núcleos de prática de Taekwondo e Parataekwondo para estudantes de baixa renda, com essa parceria proporcionar ao máximo de alunos a prática gratuita do nosso esporte o Taekwondo, além de tirá-los das ruas, afastando-os do mundo das drogas e incluindo-o no convívio social da comunidade, e incluir crianças com limitações (física, cognitiva, social) ao convívio da sociedade como todo",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3643",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "FEDERACAO GAUCHA DE TAEKWON DO",
+   "m": "PORTO ALEGRE",
+   "vc": 150000.0,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Através do TAEKWONDO incluindo o Parataekwondo e toda sua filosofia, a Federação Gaúcha de Taekwondo, visando oportunizar às crianças e adolescentes, de Escolas públicas, busca desenvolver núcleos de prática de Taekwondo e Parataekwondo para estudantes de baixa renda, com essa parceria proporcionar ao máximo de alunos a prática gratuita do nosso esporte olímpico o Taekwondo, além de tirá- los das ruas, afastando-os do mundo das drogas e incluindo-o no convívio social da comunidade, e incluir crianças com limitações (física, cognitiva, social) ao convívio da sociedade como um todo. Serão 10 turmas, inicialmente (15) quinze alunos por turma, totalizando o número de (150) alunos, aulas de segunda à sexta-feiras), em cada dia , 1 aula no turno da manhã, outra no turno da tarde, podendo chegar no máximo com esta verba, 25 alunos por turma – Escola Municipal de Ensino Fundamental Senador Alberto Pasqualini, Endereço :Rua ~Ten. Arisoly Fagundes 250, Quarta Unidade-Restinga, Porto Alegre-RS-CEP 91790-520. Este projeto, através da iniciação esportiva de qualidade, organizada pela Federação Oficial da modalidade, e com materiais de qualidade e profissionais de alto gabarito, visa oportunizar o acesso qualificado e gratuito ao esporte, todos seus benefícios e os valores desta milenar arte marcial coreana.",
+   "ar": [
+    "Infância e juventude",
+    "Saúde",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3656",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "ASSOC PAJOVA DE JUDO",
+   "m": "NOVO HAMBURGO",
+   "vc": 106920.0,
+   "vi": "07/12/2026",
+   "vf": "07/12/2027",
+   "o": "A iniciativa pretende ampliar o acesso ao esporte em comunidades com demanda por atividades socioeducativas, oferecendo aulas de judô como uma alternativa saudável de ocupação do tempo livre, fortalecendo vínculos comunitários e promovendo oportunidades de desenvolvimento pessoal e social para crianças e adolescentes dos territórios atendidos. O presente projeto tem por objeto a oferta gratuita de aulas de judô para crianças e adolescentes em situação de vulnerabilidade social nos bairros Santo Afonso e Boa Saúde, no município de Novo Hamburgo, promovendo o acesso ao esporte educacional, à inclusão social e ao desenvolvimento integral dos participantes. Serão atendidos diretamente 55 beneficiários, distribuídos em dois núcleos de atendimento. No bairro Santo Afonso, território contemplado pelo programa RS Seguro, serão formadas duas turmas no turno da manhã, totalizando 40 crianças e adolescentes, com atividades realizadas aos sábados. No bairro Boa Saúde, será formada uma turma no turno da tarde, atendendo 15 crianças e adolescentes, também com atividades aos sábados. As aulas serão conduzidas por profissionais qualificados e terão como base os princípios filosóficos e pedagógicos do judô, visando o desenvolvimento físico, motor, cognitivo e socioemocional dos participantes. Além do ensino da modalidade esportiva, o projeto buscará fortalecer valores como respeito, disciplina, responsabilidade, autocontrole, cooperação e cidadania, contribuindo para a formação integral dos alunos.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Saúde",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Consumidor e serviços",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "07/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3657",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "PROJETO DE ACOES SOCIAIS ESPACO MUSSA",
+   "m": "ALVORADA",
+   "vc": 135282.0,
+   "vi": "09/12/2026",
+   "vf": "09/12/2027",
+   "o": "Execução do projeto GINGA MUSSA, destinado ao atendimento gratuito de 100 crianças e adolescentes, com idades entre 11 e 17 anos, residentes no município de Alvorada/RS, por meio da oferta continuada de aulas de Capoeira, desenvolvidas durante o período previsto para as atividades do projeto, integrando atividades esportivas, culturais e socioeducativas. A ação promoverá o desenvolvimento físico, social e cultural dos participantes, estimulando disciplina, respeito, cooperação, autoestima, convivência comunitária e valorização da cultura brasileira.",
+   "ar": [
+    "Infância e juventude",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3677",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO ESPORTE E LAZER",
+   "cv": "FEDERACAO GAUCHA DE BASQUETEBOL",
+   "m": "CAXIAS DO SUL",
+   "vc": 148640.96,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Realizar sete edições do Tryout Social de Basquete nos municípios de São Leopoldo, Santa Cruz do Sul, Bagé, Caxias do Sul, Santa Rosa, Rio Grande e Porto Alegre, destinadas a aproximadamente 350 crianças e adolescentes de 10 a 14 anos, oriundos da rede pública de ensino, dos projetos sociais dos clubes filiados e, preferencialmente, em situação de vulnerabilidade econômica e social, proporcionando experiências de treinamento, avaliação esportiva, orientação técnica e desenvolvimento pessoal, com posterior encaminhamento dos participantes interessados para projetos sociais de basquetebol vinculados aos clubes filiados à Federação Gaúcha de Basquetebol.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3748",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "ASSOC FAZ ACONTECER",
+   "m": "PORTAO",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "O projeto Raízes Gaúchas: Música, Cultura e Tradição tem como objeto promover ações de valorização, preservação e difusão da cultura gaúcha, por meio de atividades culturais, educativas e artísticas destinadas a crianças de 6 a 15 anos.",
+   "ar": [
+    "Infância e juventude",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3767",
+   "t": "Parceria",
+   "cc": "SECRETARIA DO MEIO AMBIENTE E INFRAESTRUTURA",
+   "cv": "INSTITUTO PROTEGE",
+   "m": "SANTO ANGELO",
+   "vc": 100000.0,
+   "vi": "09/12/2026",
+   "vf": "07/12/2027",
+   "o": "Promover o controle populacional de cães e gatos por esterilização, microchipagem e cadastro no Sinpatinhas.",
+   "ar": [
+    "Ambiental",
+    "Proteção animal"
+   ],
+   "as": "07/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3876",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "CENTRO CULT E ASSISTL SAO CRISTOVAO",
+   "m": "ERECHIM",
+   "vc": 50000.0,
+   "vi": "07/12/2026",
+   "vf": "07/10/2027",
+   "o": "O presente projeto tem como objeto a oferta de curso introdutório voltado à iniciação em tecnologias digitais, programação e fundamentos de computação, utilizando atividades práticas com componentes eletrônicos e plataformas de programação em blocos, visando o desenvolvimento do pensamento computacional e da aprendizagem ativa de até 30 crianças e adolescentes dos 08 aos 17 anos, provenientes de escolas públicas do município de Erechim/RS, com foco no desenvolvimento de competências tecnológicas, cognitivas, socioemocionais e criativas, bem como aquisição de gêneros alimentícios e produtos de higiene e limpeza, necessários à organização e bem-estar durante as atividades.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Ciência, tecnologia e inovação"
+   ],
+   "as": "04/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3880",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "GRUPO DE CAVALEIROS OS FARRAPOS",
+   "m": "ENCRUZILHADA DO SUL",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "11/12/2027",
+   "o": "O projeto consiste na aquisição e confecção de 40 indumentárias tradicionalistas destinadas aos integrantes do Grupo de Cavaleiros Os Farrapos, visando à padronização visual, ao fortalecimento da identidade institucional da entidade e à qualificação da participação de seus membros em cavalgadas, eventos cívicos, culturais e ações de promoção da cultura gaúcha. Como culminância das atividades, será realizado um evento cultural de apresentação das indumentárias à comunidade, com programação artística e cultural, promovendo a valorização das tradições gaúchas, o fortalecimento dos vínculos comunitários e o incentivo à preservação e continuidade do tradicionalismo entre as atuais e futuras gerações.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3885",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "CENTRO DE TRADICOES GAUCHAS POMPILIO SILVA",
+   "m": "SANTO AUGUSTO",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "11/12/2030",
+   "o": "O presente Projeto tem por objeto a execução complementar do Programa “GAUCHISMO I”, destinado a crianças, adolescentes e jovens de Santo Au-gusto, com o objetivo de valorizar e preservar a cultura gaúcha. O projeto prevê fornecimento de alimentação durante as oficinas, aquisição de indumentárias, transporte para participação em festivais regionais e realização de apresentação cultural no município, com som, iluminação.",
+   "ar": [
+    "Energia",
+    "Infância e juventude",
+    "Transportes e rodovias",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/3888",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "CENTRO DE TRADICOES GAUCHAS POMPILIO SILVA",
+   "m": "SANTO AUGUSTO",
+   "vc": 50000.0,
+   "vi": "04/12/2026",
+   "vf": "04/03/2028",
+   "o": "O presente Projeto tem por objeto a implantação e execução do Programa “GAUCHISMO I”, destinado à promoção gratuita de aulas de danças tradicionalistas gaúchas e oficinas culturais voltadas a crianças, adolescentes e jovens do Município de Santo Augusto. O programa visa preservar, valorizar e transmitir os costumes, tradições e a identidade cultural gaúcha através da realização de oficinas de dança tradicionalista, com dois professores, aquisição de indumentárias e criação de um site para o CTG, bem como intensa divulgação do curso, da entidade e do tradicionalismo gaúcho.",
+   "ar": [
+    "Infância e juventude",
+    "Educação",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "03/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4022",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC PROJETO SOCIAL UNIAO",
+   "m": "SOBRADINHO",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "O projeto tem por Objetivo a execução de oficinas esportivas, culturais e educativas destinadas a aproximadamente 70 crianças e adolescentes em situação de vulnerabilidade Social, no Bairro União, no Município de Sobradinho/RS incluindo participantes com deficiência motora e intelectual, com suporte de profissionais materiais adequados, alimentação e atividades complementares durante a vigência do projeto.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Pessoa idosa e com deficiência",
+    "Cultura, esporte e turismo",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "09/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4092",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "INST CULT SAO FRANCISCO DE ASSIS",
+   "m": "PORTO ALEGRE",
+   "vc": 960000.0,
+   "vi": "15/12/2026",
+   "vf": "30/12/2027",
+   "o": "Implantação de um Centro de Juventude (conforme Termo de Referência e Projeto Técnico desta secretaria) com vista a incluir 600 jovens ao ano entre 14 a 29, – em vulnerabilidade pessoal e social de ambos os sexos, moradores da periferia da Lomba do Pinheiro – no mundo do trabalho, na elevação da escolaridade, e em ações de protagonismo juvenil e articulação comunitária, por meio de atividade lúdicos pedagógicas bem como pela abertura de espaço de convivência para os mesmos. Entre os 600 atendimentos ano, temos inseridos os 80 jovens multiplicadores que compoem a meta total",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Assistência social"
+   ],
+   "as": "14/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4093",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "CENTRO DE INTEGRACAO EMPRESA ESCOLA DO RS",
+   "m": "PORTO ALEGRE",
+   "vc": 960000.0,
+   "vi": "15/12/2026",
+   "vf": "30/12/2027",
+   "o": "Executar as atividades do Centro da Juventude de Alvorada, atendendo jovens de 14 a 29 anos, em situação de alta vulnerabilidade social, tornando-o uma referência para rede de assistência social e um espaço de convivência, aprendizagem e desenvolvimento para os jovens e adolescentes do município de Alvorada, proporcionando novas oportunidades e perspectivas de futuro, através de metodologias voltadas para a qualificação profissional, combate à evasão escolar e protagonismo e liderança juvenil, atuando, também, na garantia de direitos e na prevenção e redução da criminalidade. A meta a ser atendida é de 600 jovens (ano) e 80 Jovens Multiplicadores (mês).",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Segurança pública",
+    "Assistência social"
+   ],
+   "as": "14/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4094",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "ASSOC BENEFICIENTE DE AMURT AMURTEL",
+   "m": "PORTO ALEGRE",
+   "vc": 960000.0,
+   "vi": "08/12/2026",
+   "vf": "30/12/2027",
+   "o": "A Associação Beneficente AMURT-AMURTEL constitui-se como uma Organização da Sociedade Civil com sólida trajetória na promoção de direitos humanos e no desenvolvimento de iniciativas educacionais, sociais e comunitárias voltadas à superação de desigualdades sociais e à promoção da cidadania. Vamos atender 600 jovens ao ano e mais 80 bolsas mensais de jovens multiplicador. Ao longo de sua trajetória institucional, a organização tem se destacado pela execução de projetos sociais e educacionais em parceria com o poder público, atuando especialmente em territórios periféricos e contextos marcados por vulnerabilidades socioeconômicas. A atuação da instituição está fundamentada em princípios de: justiça social, equidade racial e de gênero, promoção dos direitos humanos, fortalecimento comunitário, participação social, gestão ética e transparente de recursos públicos. Aorganização possui experiência na gestão de equipes multiprofissionais e na execução de serviços voltados à infância, adolescência e juventude, com forte articulação com redes públicas de educação, assistência social, saúde e sistema de garantia de direitos. A AMURT atua a partir de uma abordagem integrada de desenvolvimento humano, buscando fortalecer trajetórias educativas, vínculos familiares e comunitários e oportunidades de inclusão social e produtiva",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Saúde",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Assistência social"
+   ],
+   "as": "07/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4095",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "INSTITUTO DE PROMOCAO HUMANA APRENDIZAGEM E C",
+   "m": "GOIANIA",
+   "vc": 960000.0,
+   "vi": "15/12/2026",
+   "vf": "30/12/2027",
+   "o": "Execução de percursos formativos integrados nas áreas de cidadania, cultura, esporte, tecnologia, qualificação profissional e inclusão produtiva, destinados a 600 jovens por ano e 80 Jovens Multiplicadores, com idade entre 14 e 29 anos, de todos os gêneros, com diferentes níveis de escolaridade e configurações familiares, prioritariamente em situação de vulnerabilidade socioeconômica. As ações serão desenvolvidas no Centro da Juventude Rubem Berta (CJRB), localizado em Porto Alegre/RS.",
+   "ar": [
+    "Direitos humanos e minorias",
+    "Infância e juventude",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Cultura, esporte e turismo",
+    "Ciência, tecnologia e inovação",
+    "Assistência social"
+   ],
+   "as": "14/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4181",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "MITRA DA ARQUIDIOCESE DE PORTO ALEGRE",
+   "m": "PORTO ALEGRE",
+   "vc": 200000.0,
+   "vi": "10/12/2026",
+   "vf": "06/10/2027",
+   "o": "Conservação e restauração integral do Retábulo do Divino Espírito Santo, bem móvel integrado à Igreja Matriz de Nossa Senhora da Conceição de Viamão/RS, tombada individualmente pelo IPHAN (Processo nº 96-T-38, inscrição nº 184 no Livro do Tombo das Belas Artes, de 20/07/1938).",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "09/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4216",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "GRUPO DE TRADICAO E CULTURA 20 DE SETEMBRO",
+   "m": "XANGRI-LA",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "12/06/2027",
+   "o": "Fomentar a cultura por meio da manutenção da agenda cultural do CTG, mediante a aquisição de pilchas para as invernadas artísticas, viabilizando sua participação em apresentações culturais e na Final do ENART.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4346",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "CENTRO DE TRADICOES GAUCHAS TAURAS DA TRADICAO",
+   "m": "TRES CACHOEIRAS",
+   "vc": 50000.0,
+   "vi": "14/12/2026",
+   "vf": "14/12/2027",
+   "o": "Realização do Festa Campeira Tradicionalista do CTG Tauras da Tradição, no Município de Três Cachoeiras/RS, com programação cultural e campeira nos dias 01 e 02 de maio de 2027., compreendendo provas e modalidades tradicionalistas de laço, entre elas laço individual, laço duplas, laço pai e filho, laço piá, laço prenda, laço inclusão e laço vaca parada, bem como as respectivas finais previstas na programação oficial. Para viabilizar a execução das provas campeiras, será contratado serviço de locação de aproximadamente 200 reses de gado, com transporte incluso, diretamente vinculadas à realização das atividades que integram o evento.",
+   "ar": [
+    "Transportes e rodovias",
+    "Cultura, esporte e turismo",
+    "Homenagens e datas",
+    "Assistência social"
+   ],
+   "as": "11/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4407",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "ASSOC TRADICIONALISTA SANTA CRUZENSE",
+   "m": "SANTA CRUZ DO SUL",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "11/12/2027",
+   "o": "Realização de dois eventos culturais promovidos pela Associação Tradicionalista Santacruzense (ATS): o Festival Campeiro ATS, no Parque de Eventos de Santa Cruz do Sul, e o Festival Vinho e Tradição, na Praça da Bandeira, localizada na Rua Marechal Floriano, região central do município. O projeto prevê a contratação de serviços especializados para o planejamento, a organização e a execução dos eventos, contemplando a promoção de atividades campeiras e tradicionalistas, a valorização da música gaúcha e regional e a participação da comunidade em manifestações culturais. A iniciativa busca fortalecer a presença da cultura tradicionalista nos espaços de convivência e de realização de eventos do município, contribuindo para a preservação e a difusão das tradições gaúchas.",
+   "ar": [
+    "Agropecuária e rural",
+    "Cultura, esporte e turismo",
+    "Obras e infraestrutura"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4408",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE DESENVOLVIMENTO SOCIAL",
+   "cv": "ASSOC AMIGOS DE SANTA RITA",
+   "m": "GUAPORE",
+   "vc": 100000.0,
+   "vi": "10/12/2026",
+   "vf": "10/10/2027",
+   "o": "Manutenção dos atendimentos socioassistenciais para as pessoas idosas em acolhimento.",
+   "ar": [
+    "Pessoa idosa e com deficiência",
+    "Assistência social"
+   ],
+   "as": "04/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4517",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE JUSTICA, CIDADANIA E DIREITOS HUMANOS",
+   "cv": "UNIAO DE CEGOS DO RIO GRANDE DO SUL",
+   "m": "PORTO ALEGRE",
+   "vc": 50000.0,
+   "vi": "11/12/2026",
+   "vf": "11/12/2027",
+   "o": "O presente plano de trabalho tem por objeto a realização de atividades de educação musical e inclusão sociocultural voltadas a 20 pessoas com deficiência visual (cegueira ou baixa visão), de ambos os sexos, maiores de 12 anos, residentes em Porto Alegre ou região metropolitana, por meio de oficinas de teclado com frequência de duas vezes na semana com carga horária de 04 horas por oficina totalizando 08 horas semanais a ser realizado no turno vespertino, ao longo de 12 meses, utilizando método adaptado em musicografia Braille ; oficinas de tango com frequência de uma vezes na semana com carga horária semanal de 04 horas; além da aquisição de instrumentos musicais de percussão. As atividades serão executadas na sede da OSC, em ambiente acessível dotado de sala de música.",
+   "ar": [
+    "Ambiental",
+    "Direitos humanos e minorias",
+    "Pessoa idosa e com deficiência",
+    "Educação",
+    "Economia, trabalho e empresas",
+    "Habitação e urbanismo",
+    "Cultura, esporte e turismo",
+    "Ciência, tecnologia e inovação"
+   ],
+   "as": "10/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4518",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "CENTRO DE TRAD GAUCHA SENTINELA DOS CERROS",
+   "m": "CACAPAVA DO SUL",
+   "vc": 100000.0,
+   "vi": "08/12/2026",
+   "vf": "12/12/2027",
+   "o": "Qualificar e ampliar a programação cultural do Centro de Tradições Gaúchas por meio da realização de oficinas formativas e atividades de aperfeiçoamento nas áreas de dança tradicional gaúcha, música, declamação e demais expressões artísticas vinculadas ao tradicionalismo. Para viabilizar a execução das ações propostas, prevê-se também a estruturação e instrumentalização do espaço cultural mediante a aquisição de materiais, equipamentos e itens necessários ao desenvolvimento das atividades.",
+   "ar": [
+    "Saúde",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "06/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4529",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE TRABALHO E DESENVOLVIMENTO PROFISSIONAL",
+   "cv": "UNISOL/RS",
+   "m": "PORTO ALEGRE",
+   "vc": 100000.0,
+   "vi": "08/12/2026",
+   "vf": "08/12/2027",
+   "o": "Promover o desenvolvimento territorial e o fortalecimento da Economia Solidária nos territórios dos Bancos Comunitários Justa Troca, Farrapos, Colina do Prado, Umbu e Mario Quintana, por meio de ações integradas de mobilização, formação técnica e de gestão, incentivo à comercialização local com moedas comunitárias e inclusão socioprodutiva de trabalhadores, empreendimentos solidários e grupos comunitários.",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Consumidor e serviços"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4562",
+   "t": "Parceria",
+   "cc": "SECRETARIA DE TRABALHO E DESENVOLVIMENTO PROFISSIONAL",
+   "cv": "CENTRO DE REFERENCIA PROF LISIANE LOPES",
+   "m": "CHARQUEADAS",
+   "vc": 50000.0,
+   "vi": "07/12/2026",
+   "vf": "09/12/2027",
+   "o": "Executar ações integradas de formação e qualificação profissional, assessoramento técnico e fortalecimento de empreendimentos de economia solidária, por meio da realização de oficinas, capacitações, acompanhamento técnico e ações de comercialização, visando à inclusão produtiva, à geração de trabalho e renda, ao fortalecimento das cadeias produtivas locais e ao desenvolvimento socioeconômico do município de Charqueadas/RS.",
+   "ar": [
+    "Economia, trabalho e empresas",
+    "Assistência social"
+   ],
+   "as": "07/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4595",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "ASSOCIACAO BENEFICENTE RECREATIVA E CULTURAL J",
+   "m": "ALVORADA",
+   "vc": 50000.0,
+   "vi": "07/12/2026",
+   "vf": "07/04/2027",
+   "o": "Realização do Festival da Cultura Popular, iniciativa destinada à promoção, valorização, preservação e difusão das manifestações da cultura popular brasileira, mediante programação gratuita composta por atividades artístico formativas, oficinas culturais, rodas de conversa, apresentações, ações de educação patrimonial e atividades de integração comunitária. A programação terá como eixo formativo a realização do Workshop Samba do Sabiá, atividade de conteúdo especializado e metodologia própria voltada à transmissão e ao compartilhamento de conhecimentos relacionados ao samba e às manifestações da cultura popular, promovendo o contato dos participantes com saberes, experiências e referências culturais específicas. O Festival compreenderá, ainda, a realização de 06 (seis) oficinas culturais, nas áreas de percussão, jongo, hip-hop, dança, capoeira e batalha de rima, além da participação artística da Escola de Samba Jardim Algarve, rodas de conversa e momentos de intercâmbio entre artistas, agentes culturais, mestres, oficineiros e comunidade.",
+   "ar": [
+    "Educação",
+    "Cultura, esporte e turismo"
+   ],
+   "as": "02/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4747",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "INSTITUTO CULTURAL E SOCIAL AGORA ICSA",
+   "m": "CACHOEIRINHA",
+   "vc": 100000.0,
+   "vi": "10/12/2026",
+   "vf": "12/08/2027",
+   "o": "Para qualificar a agenda cultural 2027 e as atividades propostas por nossa instituição, queremos realizar a 4ª Feira do Livro do Instituto Cultural e Social Ágora, em Cachoeirinha, no Rio Grande do Sul, com programação composta por encontros com escritores e profissionais da literatura, contações de histórias, apresentações teatrais e musicais, atividades de mediação e incentivo à leitura, e distribuição de livros para professores e estudantes de escolas públicas do município.",
+   "ar": [
+    "Educação",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4785",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "ASSOC RIOGRANDENSE DE BIBLIOTECARIOS",
+   "m": "PORTO ALEGRE",
+   "vc": 50000.0,
+   "vi": "08/12/2026",
+   "vf": "09/12/2027",
+   "o": "Fomentar as atividades formativas do segmento de literatura, por meio da realização de cursos, oficinas e palestras voltados à qualificação de profissionais, agentes culturais e demais interessados, promovendo o acesso ao conhecimento, a formação, a troca de experiências e o fortalecimento das ações culturais relacionadas à literatura, ao livro, à leitura e às bibliotecas no Estado do Rio Grande do Sul.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4790",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "FRONTEIRA DO RIO GRANDE CENTRO DE TRADICOES GA",
+   "m": "VICENTE DUTRA",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "10/12/2027",
+   "o": "O objeto da parceria consiste no fortalecimento e na qualificação das invernadas artísticas da entidade, por meio da aquisição de indumentárias tradicionalistas destinadas aos seus integrantes, bem como na realização do XI Rodeio Crioulo Interestadual, programado para os dias 18, 19 e 20 de dezembro de 2026, visando ao fomento, à preservação e à disseminação da cultura gaúcha, além do incentivo às manifestações tradicionalistas. Com vistas à continuidade e ao aprimoramento das atividades culturais promovidas pela instituição, a ação contemplará a renovação das indumentárias utilizadas pelas invernadas artísticas e a realização do rodeio interestadual, ampliando o acesso da comunidade às expressões tradicionalistas e contribuindo para a salvaguarda do patrimônio cultural imaterial do Estado do Rio Grande do Sul. A iniciativa contribuirá, ainda, para a formação cultural da população, a preservação das tradições gaúchas e a valorização da identidade cultural do Estado, com especial impacto no município de Vicente Dutra e em sua área de influência.",
+   "ar": [
+    "Cultura, esporte e turismo"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4793",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "INSTITUTO TROCANDO IDEIA DE TECNOLOGIA SOCIAL",
+   "m": "PORTO ALEGRE",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "11/12/2027",
+   "o": "Realização do projeto “Boca Braba – Ciclo de Temas Difíceis”, composto por um ciclo de 04 encontros presenciais na cidade de Porto Alegre/RS, com duração de 03 horas cada, em 02 dias, num final de semana, totalizando 12 horas de atividades culturais gratuitas, destinadas à promoção de debates e mediação cultural, voltados ao fortalecimento do diálogo social, da formação cidadã e da participação comunitária através da cultura. As ações contemplam planejamento executivo, produção cultural, comunicação, recepção, mediação/apresentação, ambientação cenográfica e registro das atividades, garantindo condições adequadas de execução, acessibilidade e participação pública.",
+   "ar": [
+    "Ambiental",
+    "Pessoa idosa e com deficiência",
+    "Cultura, esporte e turismo",
+    "Assistência social"
+   ],
+   "as": "09/12/2026",
+   "tp": "Termo Colaboração",
+   "dt": "2026-12-19"
+  },
+  {
+   "k": "P 2026/4991",
+   "t": "Parceria",
+   "cc": "SECRETARIA DA CULTURA",
+   "cv": "PIQUETE DE LACADORES TRES ESTANCIAS",
+   "m": "ROLANTE",
+   "vc": 50000.0,
+   "vi": "10/12/2026",
+   "vf": "20/12/2027",
+   "o": "O projeto “Três Estâncias: Estrutura para a Tradição” realização de eventos culturais tradicionalistas, incentivando a transmissão dos saberes, costumes e práticas da cultura gaúcha entre gerações, além de contribuir para a continuidade do Rodeio Rolantchê 2027, realizado anualmente no Município de Rolante/RS. O projeto será viabilizado mediante a aquisição de mourões, trambelhos, sarrafões, aramados, cabos de aço, grampos, pregos e demais materiais necessários, bem como a contratação de serviços de terceiros para a execução de melhorias nas mangueiras, cercamentos e demais estruturas destinadas ao alojamento, contenção e manejo de animais utilizados nas atividades culturais tradicionalistas",
+   "ar": [
+    "Cultura, esporte e turismo",
+    "Proteção animal",
+    "Obras e infraestrutura"
+   ],
+   "as": "08/12/2026",
+   "tp": "Termo Fomento",
+   "dt": "2026-12-19"
+  },
   {
    "k": "C 2025/4996",
    "t": "Convênio",
