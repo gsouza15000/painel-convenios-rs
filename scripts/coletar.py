@@ -9,7 +9,7 @@ Uso:
   python scripts/coletar.py --auto                  # ano corrente (+ anterior aos domingos)
   python scripts/coletar.py --anos 2023 2024 2025 2026
 """
-import argparse, concurrent.futures as cf, datetime as dt, html, http.cookiejar, json, os, re, sys, time
+import argparse, concurrent.futures as cf, datetime as dt, html, http.cookiejar, json, os, re, sys, threading, time
 import urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
@@ -119,8 +119,21 @@ def coletar_ano(sess, ano):
     print(f"  {sess.tipo} {ano}: teto de {TETO} linhas, dividindo por município ({len(sess.municipios)})")
     achados = {x["k"]: x for x in base}
 
+    local = threading.local()
+
     def um(mun):
-        p = sess.pesquisar(f_CodExercicioConvenio=str(ano), f_Municipio=mun)
+        # Cada thread usa a própria sessão: compartilhar o opener/cookies entre
+        # threads faz as consultas interferirem umas nas outras no portal.
+        try:
+            if not hasattr(local, "sess"):
+                local.sess = Sessao(sess.tipo)
+                local.sess.abrir()
+            p = local.sess.pesquisar(f_CodExercicioConvenio=str(ano), f_Municipio=mun)
+        except Exception as e:  # noqa
+            # Um município que falha não derruba a coleta: os registros dele que já
+            # estão na base são mantidos (por_chave nunca é podada).
+            print(f"::warning::{sess.tipo} {ano}: falha ao coletar {mun} ({e}); mantidos os registros anteriores", file=sys.stderr)
+            return []
         r = linhas(p, sess.tipo)
         if total_linhas(p) >= TETO:
             print(f"  ATENÇÃO: {mun} também atingiu o teto", file=sys.stderr)
@@ -198,7 +211,13 @@ def main():
         sessoes[tipo] = s
         for ano in anos:
             print(f"coletando {tipo} {ano}...")
-            lista = coletar_ano(s, ano)
+            try:
+                lista = coletar_ano(s, ano)
+            except Exception as e:  # noqa
+                # Falha do portal numa consulta não aborta a execução: segue com a
+                # base anterior deste tipo/ano e coleta o restante.
+                print(f"::warning::{tipo} {ano}: coleta falhou ({e}); mantida a base anterior", file=sys.stderr)
+                continue
             antigos_ano = {k: x for k, x in por_chave.items() if x["t"] == tipo and x["a"] == ano}
             ja = len(antigos_ano)
             if ja and len(lista) < ja * 0.85:
